@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="When To Send" section_id="9faa801edb32974058f25c88dc961961" sys_domain="global" table="sysevent_email_action" version="3" view="slack">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>generation_type</element>
+            <position>0</position>
+            <sys_created_by>whgroup\dmurray</sys_created_by>
+            <sys_created_on>2019-06-26 15:04:59</sys_created_on>
+            <sys_id>067c9559db9a3f8058f25c88dc961934</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="When To Send" display_value="When To Send" name="sysevent_email_action" sys_domain="global" view="9a778c1adb32974058f25c88dc96190d">9faa801edb32974058f25c88dc961961</sys_ui_section>
+            <sys_updated_by>whgroup\dmurray</sys_updated_by>
+            <sys_updated_on>2019-06-26 15:04:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>event_name</element>
+            <position>1</position>
+            <sys_created_by>whgroup\dmurray</sys_created_by>
+            <sys_created_on>2019-06-26 15:04:59</sys_created_on>
+            <sys_id>8a7c9559db9a3f8058f25c88dc961934</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="When To Send" display_value="When To Send" name="sysevent_email_action" sys_domain="global" view="9a778c1adb32974058f25c88dc96190d">9faa801edb32974058f25c88dc961961</sys_ui_section>
+            <sys_updated_by>whgroup\dmurray</sys_updated_by>
+            <sys_updated_on>2019-06-26 15:04:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>whgroup\dmurray</sys_created_by>
+            <sys_created_on>2019-06-26 15:04:59</sys_created_on>
+            <sys_id>027c9559db9a3f8058f25c88dc961935</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="When To Send" display_value="When To Send" name="sysevent_email_action" sys_domain="global" view="9a778c1adb32974058f25c88dc96190d">9faa801edb32974058f25c88dc961961</sys_ui_section>
+            <sys_updated_by>whgroup\dmurray</sys_updated_by>
+            <sys_updated_on>2019-06-26 15:04:59</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>action_update</element>
+            <position>3</position>
+            <sys_created_by>whgroup\dmurray</sys_created_by>
+            <sys_created_on>2019-06-26 15:04:59</sys_created_on>
+            <sys_id>867c9559db9a3f8058f25c88dc961935</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="When To Send" display_value="When To Send" name="sysevent_email_action" sys_domain="global" view="9a778c1adb32974058f25c88dc96190d">9faa801edb32974058f25c88dc961961</sys_ui_section>
+            <sys_updated_by>whgroup\dmurray</sys_updated_by>
+            <sys_updated_on>2019-06-26 15:04:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>action_insert</element>
+            <position>4</position>
+            <sys_created_by>whgroup\dmurray</sys_created_by>
+            <sys_created_on>2019-06-26 15:04:59</sys_created_on>
+            <sys_id>0e7c9559db9a3f8058f25c88dc961935</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="When To Send" display_value="When To Send" name="sysevent_email_action" sys_domain="global" view="9a778c1adb32974058f25c88dc96190d">9faa801edb32974058f25c88dc961961</sys_ui_section>
+            <sys_updated_by>whgroup\dmurray</sys_updated_by>
+            <sys_updated_on>2019-06-26 15:04:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>5</position>
+            <sys_created_by>whgroup\dmurray</sys_created_by>
+            <sys_created_on>2019-06-26 15:04:59</sys_created_on>
+            <sys_id>827c9559db9a3f8058f25c88dc961936</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="When To Send" display_value="When To Send" name="sysevent_email_action" sys_domain="global" view="9a778c1adb32974058f25c88dc96190d">9faa801edb32974058f25c88dc961961</sys_ui_section>
+            <sys_updated_by>whgroup\dmurray</sys_updated_by>
+            <sys_updated_on>2019-06-26 15:04:59</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>condition</element>
+            <position>6</position>
+            <sys_created_by>whgroup\dmurray</sys_created_by>
+            <sys_created_on>2019-06-26 15:04:59</sys_created_on>
+            <sys_id>0a7c9559db9a3f8058f25c88dc961936</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="When To Send" display_value="When To Send" name="sysevent_email_action" sys_domain="global" view="9a778c1adb32974058f25c88dc96190d">9faa801edb32974058f25c88dc961961</sys_ui_section>
+            <sys_updated_by>whgroup\dmurray</sys_updated_by>
+            <sys_updated_on>2019-06-26 15:04:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_slack_channels</element>
+            <position>7</position>
+            <sys_created_by>whgroup\dmurray</sys_created_by>
+            <sys_created_on>2019-06-26 15:04:59</sys_created_on>
+            <sys_id>8e7c9559db9a3f8058f25c88dc961936</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="When To Send" display_value="When To Send" name="sysevent_email_action" sys_domain="global" view="9a778c1adb32974058f25c88dc96190d">9faa801edb32974058f25c88dc961961</sys_ui_section>
+            <sys_updated_by>whgroup\dmurray</sys_updated_by>
+            <sys_updated_on>2019-06-26 15:04:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_basic_message_formatting</element>
+            <position>8</position>
+            <sys_created_by>whgroup\dmurray</sys_created_by>
+            <sys_created_on>2019-06-26 15:04:59</sys_created_on>
+            <sys_id>067c9559db9a3f8058f25c88dc961937</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="When To Send" display_value="When To Send" name="sysevent_email_action" sys_domain="global" view="9a778c1adb32974058f25c88dc96190d">9faa801edb32974058f25c88dc961961</sys_ui_section>
+            <sys_updated_by>whgroup\dmurray</sys_updated_by>
+            <sys_updated_on>2019-06-26 15:04:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>message_text</element>
+            <position>9</position>
+            <sys_created_by>whgroup\dmurray</sys_created_by>
+            <sys_created_on>2019-06-26 15:04:59</sys_created_on>
+            <sys_id>8a7c9559db9a3f8058f25c88dc961937</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="When To Send" display_value="When To Send" name="sysevent_email_action" sys_domain="global" view="9a778c1adb32974058f25c88dc96190d">9faa801edb32974058f25c88dc961961</sys_ui_section>
+            <sys_updated_by>whgroup\dmurray</sys_updated_by>
+            <sys_updated_on>2019-06-26 15:04:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>When To Send</caption>
+            <header>false</header>
+            <name>sysevent_email_action</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 15:50:38</sys_created_on>
+            <sys_customer_update>false</sys_customer_update>
+            <sys_domain>global</sys_domain>
+            <sys_id>9faa801edb32974058f25c88dc961961</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>When To Send</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+            <sys_policy/>
+            <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+            <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+            <sys_update_name>sys_ui_section_9faa801edb32974058f25c88dc961961</sys_update_name>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 15:50:38</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Slack" name="slack">9a778c1adb32974058f25c88dc96190d</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

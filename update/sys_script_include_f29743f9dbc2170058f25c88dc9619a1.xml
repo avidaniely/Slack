@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_wihp_slack.SlackMessage</api_name>
+        <client_callable>false</client_callable>
+        <description/>
+        <name>SlackMessage</name>
+        <script><![CDATA[var SlackMessage = Class.create();
+SlackMessage.prototype = {
+	LOGGER_SOURCE: "SLACK",
+	
+	initialize: function() {
+		this._addDebugMsg("initialize!");
+		this.userNameField = gs.getProperty('x_wihp_slack.slack_message.user.name.field');
+		this.testChannel = gs.getProperty('slack_message.test.channel')||false;
+		this.debugMsg="";
+		this.endpoint = gs.getProperty('slack_message.default_endpoint');
+		this.method="post";
+		this.payload = {
+			channels:"",
+			username:gs.getProperty('slack_message.default_username'),
+			text: "",
+			attachments: []
+			
+		};
+		if (gs.getProperty('slack_message.default_icon_url') != '') {
+			this.payload.icon_url = gs.getProperty('slack_message.default_icon_url');
+		}
+		else if (gs.getProperty('slack_message.default_icon_emoji') != '') {
+			this.payload.icon_emoji = gs.getProperty('slack_message.default_icon_emoji');
+		}
+	},
+	
+	
+	_addDebugMsg: function(msg) {
+		this.debugMsg+="\n"+msg;
+	},
+	
+	executeDebug :function (){
+		gs.info(this.debugMsg, this.LOGGER_SOURCE);
+		
+	},
+
+
+	checkCondition : function (recordGR){
+
+		var tu = new GlideTableHierarchy (recordGR.getTableName());
+		var tables = tu.getTables();
+
+	
+		var script="";
+		var cond = new GlideRecord('x_wihp_slack_slack_notifications');
+		cond.addActiveQuery();
+		cond.addQuery('table','IN',tables);
+		cond.query();
+		while (cond.next()) {
+
+
+			
+			if(GlideFilter.checkRecord(recordGR, cond.filter_condition)){
+				if (recordGR.operation() == "insert" && cond.getValue('inserted')==true){
+					this.execute(cond,recordGR);		
+				}
+				if (recordGR.operation() == "update" && cond.getValue('updated')==true){
+					this.execute(cond,recordGR);
+					
+				}
+					
+			}
+	}
+
+
+	},
+
+
+	sendExternal: function (text, channels) {
+		this._addDebugMsg("execute text: "+text+"  channels "+channels);
+	
+		if(this.testChannel){
+			this._send(text, this.testChannel);
+		}
+			
+		else{
+
+			//get channel list
+			var channelsArr = channels.split(",");
+			for (var i=0; i< channelsArr.length; i++) {
+				this._send(text, channelsArr[i]);
+			}
+
+		}
+	},
+
+	execute: function (conditionGR,tableGR) {
+
+
+		this.conditionGR=conditionGR;
+		this.tableGR=tableGR;
+		var userList = [];
+
+		var text = new x_wihp_slack.RecordToHTMLCustom(this.tableGR.getTableName(),this.tableGR.getValue('sys_id'),this.conditionGR.getValue('message')).toString();
+		var channels = this.conditionGR.slack_channels;
+		var users_groups_in_fields= this.conditionGR.users_groups_in_fields;
+		var userdInList = this.conditionGR.users;
+		var groupsInList =this.conditionGR.groups 
+		
+		
+		if(this.testChannel){
+
+			this._send(text, this.testChannel);
+		}
+			
+		else{
+
+			//get channel list
+			var channelsArr = channels.split(",");
+			for (var i=0; i< channelsArr.length; i++) {
+				this._send(text, channelsArr[i]);
+			}
+
+
+			//get user list
+
+			if(users_groups_in_fields!=""){
+				var usersArr = users_groups_in_fields.split(",");		
+				for (var i=0; i< usersArr.length; i++) {
+					var user= this._getUserCNByFieldName(usersArr[i]);
+					if(user)
+						userList.push(user);
+				
+				}
+			}
+
+			if(userdInList!=""){
+				var usersListArr = userdInList.split(",");		
+				for (var i=0; i< usersListArr.length; i++) {
+					var user= this._getUserCNByID(usersListArr[i]);
+					if (user)
+						userList.push(user);
+				}
+			}
+
+
+			if(groupsInList!=""){
+				var groupsInListArr = groupsInList.split(",");	
+				for (var i=0; i< groupsInListArr.length; i++) {
+					var arr = this._getGroupMembersCN(groupsInListArr[i]);
+					if(arr)
+					var  userList = userList.concat(arr);
+				}
+			}
+			
+			var arrayUtil = new global.ArrayUtil();
+    		userList = arrayUtil.unique(userList);
+
+		//	gs.info("Users to send: "+ userList.join());
+
+			var arrLength = userList.length;
+
+
+			for (var k=0 ; k<arrLength; k++) {
+				this._send(text, userList[k]);
+			}
+
+		}
+		
+	},
+
+
+	_getGroupMembersCN: function(groupID){
+
+		var members =[];
+		var UserGR = new GlideRecord ('sys_user_grmember');
+		UserGR.addQuery('group',groupID);
+		UserGR.query();
+		while (UserGR.next()){
+			var memberCN = this._getUserCNByID(UserGR.user.sys_id);
+			members.push(memberCN);
+		}
+		if(members.length>0)
+			return members;
+
+		return null;
+	},
+
+	
+
+	_getUserCNByID: function(userID){
+
+
+		var UserGR = new GlideRecord ('sys_user');
+		if (UserGR.get(userID)){
+			return "@"+UserGR.getValue(this.userNameField);
+		}
+	},
+
+
+
+	_getUserCNByFieldName :function (FieldName){
+		var userID = this.tableGR.getValue(FieldName);
+		var UserGR = new GlideRecord ('sys_user');
+		if (UserGR.get(userID)){
+			return "@"+UserGR.getValue(this.userNameField);
+		}
+		return null;
+	},
+	
+	
+	
+	_send: function (text, channel) {
+		
+		// Set the text and channel (or fall back to defaults)
+		this.payload.text = text || this.payload.text;
+		this.payload.channel = channel || this.payload.channel;
+		
+		// Encode the payload as JSON
+		var myjson = new global.JSON();
+		var encoded_payload = myjson.encode(this.payload);
+		
+		//         // Create and send the REST Message+
+		this._addDebugMsg("BODY to be Submitted: " + encoded_payload);
+		this._addDebugMsg("execute text: "+text+"  channel/user "+channel);
+		var r = new sn_ws.RESTMessageV2('x_wihp_slack.Slack', 'Post message');
+		r.setEndpoint(gs.getProperty('slack_message.default_endpoint'));
+		r.setRequestBody(encoded_payload);
+		r.executeAsync();
+		this.executeDebug();
+
+	},
+
+
+	'type': 'SlackMessage'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2018-05-14 09:34:04</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f29743f9dbc2170058f25c88dc9619a1</sys_id>
+        <sys_mod_count>212</sys_mod_count>
+        <sys_name>SlackMessage</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy>protected</sys_policy>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_script_include_f29743f9dbc2170058f25c88dc9619a1</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2019-08-15 10:40:22</sys_updated_on>
+    </sys_script_include>
+</record_update>

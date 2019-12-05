@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Slack" section_id="6dfd2b0adbbe574058f25c88dc9619f4" sys_domain="global" table="live_table_notification" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>table</element>
+            <position>0</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:47:43</sys_created_on>
+            <sys_id>768e674adbbe574058f25c88dc9619ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Slack" display_value="Slack" name="live_table_notification" sys_domain="global" view="Default view">6dfd2b0adbbe574058f25c88dc9619f4</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:47:43</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:47:43</sys_created_on>
+            <sys_id>f68e674adbbe574058f25c88dc9619ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Slack" display_value="Slack" name="live_table_notification" sys_domain="global" view="Default view">6dfd2b0adbbe574058f25c88dc9619f4</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:47:43</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>2</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:47:43</sys_created_on>
+            <sys_id>7a8e674adbbe574058f25c88dc9619ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Slack" display_value="Slack" name="live_table_notification" sys_domain="global" view="Default view">6dfd2b0adbbe574058f25c88dc9619f4</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:47:43</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>action_insert</element>
+            <position>3</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:47:43</sys_created_on>
+            <sys_id>fa8e674adbbe574058f25c88dc9619ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Slack" display_value="Slack" name="live_table_notification" sys_domain="global" view="Default view">6dfd2b0adbbe574058f25c88dc9619f4</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:47:43</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>action_update</element>
+            <position>4</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:47:43</sys_created_on>
+            <sys_id>7e8e674adbbe574058f25c88dc9619ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Slack" display_value="Slack" name="live_table_notification" sys_domain="global" view="Default view">6dfd2b0adbbe574058f25c88dc9619f4</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:47:43</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>5</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:47:43</sys_created_on>
+            <sys_id>fe8e674adbbe574058f25c88dc9619ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Slack" display_value="Slack" name="live_table_notification" sys_domain="global" view="Default view">6dfd2b0adbbe574058f25c88dc9619f4</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:47:43</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>condition</element>
+            <position>6</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:47:43</sys_created_on>
+            <sys_id>728e674adbbe574058f25c88dc9619ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Slack" display_value="Slack" name="live_table_notification" sys_domain="global" view="Default view">6dfd2b0adbbe574058f25c88dc9619f4</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:47:43</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>7</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:47:43</sys_created_on>
+            <sys_id>f28e674adbbe574058f25c88dc9619ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Slack" display_value="Slack" name="live_table_notification" sys_domain="global" view="Default view">6dfd2b0adbbe574058f25c88dc9619f4</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:47:43</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>message</element>
+            <position>8</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:47:43</sys_created_on>
+            <sys_id>768e674adbbe574058f25c88dc9619ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Slack" display_value="Slack" name="live_table_notification" sys_domain="global" view="Default view">6dfd2b0adbbe574058f25c88dc9619f4</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:47:43</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>before_script</element>
+            <position>9</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:47:43</sys_created_on>
+            <sys_id>f68e674adbbe574058f25c88dc9619ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Slack" display_value="Slack" name="live_table_notification" sys_domain="global" view="Default view">6dfd2b0adbbe574058f25c88dc9619f4</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:47:43</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Slack</caption>
+            <header>false</header>
+            <name>live_table_notification</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2018-06-21 13:45:11</sys_created_on>
+            <sys_customer_update>false</sys_customer_update>
+            <sys_domain>global</sys_domain>
+            <sys_id>6dfd2b0adbbe574058f25c88dc9619f4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Slack</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+            <sys_policy/>
+            <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+            <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+            <sys_update_name>sys_ui_section_6dfd2b0adbbe574058f25c88dc9619f4</sys_update_name>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2018-06-21 13:45:11</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="syntax_editor_macro">
+    <syntax_editor_macro action="INSERT_OR_UPDATE">
+        <comments/>
+        <name>slack</name>
+        <sys_class_name>syntax_editor_macro</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2018-05-16 14:05:41</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7af65eeedb82970058f25c88dc9619cd</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>slack</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>syntax_editor_macro_7af65eeedb82970058f25c88dc9619cd</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2018-05-16 17:31:24</sys_updated_on>
+        <text>var text ="$0";&#13;
+    var cahnnels="$0";  // comma separated. for example #service-now,#tools-team&#13;
+    new x_wihp_slack.SlackMessage().execute(text,cahnnels);</text>
+    </syntax_editor_macro>
+</record_update>

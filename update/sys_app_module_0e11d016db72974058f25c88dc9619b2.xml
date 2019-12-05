@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <application display_value="Slack integration">c7a58b79dbc2170058f25c88dc9619e4</application>
+        <assessment/>
+        <content_page/>
+        <device_type/>
+        <filter table="sysevent_email_action">u_slack=true^EQ<item endquery="false" field="u_slack" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>NEW</link_type>
+        <map_page/>
+        <mobile_title>https://williamhilldev.service-now.com/nav_to.do?uri=%2Fsysevent_email_action.do</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>sysevent_email_action</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query>/nav_to.do?uri=%2Fsysevent_email_action.do%3Fsys_id%3D-1%26sysparm_view%3Dslack%26sysparm_query%3Du_slack%3Dtrue</query>
+        <report/>
+        <roles/>
+        <survey/>
+        <survey_overwrite>true</survey_overwrite>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2018-06-21 16:19:18</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_domain>global</sys_domain>
+        <sys_id>0e11d016db72974058f25c88dc9619b2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Create new slack message</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_app_module_0e11d016db72974058f25c88dc9619b2</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2019-08-14 10:30:31</sys_updated_on>
+        <timeline_page/>
+        <title>Create new slack message</title>
+        <u_basic_module/>
+        <u_count_color/>
+        <u_count_filter/>
+        <u_refresh_interval/>
+        <u_show_count>false</u_show_count>
+        <u_sort_order/>
+        <u_tablet_only>false</u_tablet_only>
+        <uncancelable>false</uncancelable>
+        <view_name>slack</view_name>
+        <window_name/>
+    </sys_app_module>
+</record_update>
