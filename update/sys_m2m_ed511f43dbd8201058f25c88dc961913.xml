@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_m2m">
+    <sys_m2m action="INSERT_OR_UPDATE">
+        <from_table>x_wihp_slack_slack_notifications</from_table>
+        <m2m_from_field>slack_notifications</m2m_from_field>
+        <m2m_from_label>Users</m2m_from_label>
+        <m2m_table>x_wihp_slack_unsubscribe_m2m_users_slack_notifications</m2m_table>
+        <m2m_to_field>user</m2m_to_field>
+        <m2m_to_label>Slack notifications</m2m_to_label>
+        <sys_class_name>sys_m2m</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-10 12:33:45</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>ed511f43dbd8201058f25c88dc961913</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_m2m_ed511f43dbd8201058f25c88dc961913</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-10 12:33:45</sys_updated_on>
+        <to_table>sys_user</to_table>
+    </sys_m2m>
+</record_update>

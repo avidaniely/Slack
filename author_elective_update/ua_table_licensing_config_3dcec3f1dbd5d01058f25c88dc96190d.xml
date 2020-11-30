@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ua_table_licensing_config">
+    <ua_table_licensing_config action="DELETE">
+        <is_fulfillment>false</is_fulfillment>
+        <license_condition/>
+        <license_model>none</license_model>
+        <license_roles/>
+        <name>x_wihp_slack_slack_id</name>
+        <op_delete>true</op_delete>
+        <op_insert>true</op_insert>
+        <op_update>true</op_update>
+        <owner_condition/>
+        <sys_class_name>ua_table_licensing_config</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-10 12:00:53</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>3dcec3f1dbd5d01058f25c88dc96190d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_wihp_slack_slack_id</sys_name>
+        <sys_package display_value="WH Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="WH Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>ua_table_licensing_config_3dcec3f1dbd5d01058f25c88dc96190d</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-06-10 12:00:53</sys_updated_on>
+    </ua_table_licensing_config>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Slack">5c338f75dbc2170058f25c88dc961986</application>
+        <comments/>
+        <file_path/>
+        <instance_id>ea2e93d70a0aa03a009a2a3ce5e2c441</instance_id>
+        <instance_name>williamhilldev</instance_name>
+        <name>ua_table_licensing_config_3dcec3f1dbd5d01058f25c88dc96190d</name>
+        <order/>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ua_table_licensing_config"><ua_table_licensing_config action="INSERT_OR_UPDATE"><is_fulfillment>false</is_fulfillment><license_condition/><license_model>none</license_model><license_roles/><name>x_wihp_slack_slack_id</name><op_delete>true</op_delete><op_insert>true</op_insert><op_update>true</op_update><owner_condition/><sys_class_name>ua_table_licensing_config</sys_class_name><sys_created_by>whgroup\adaniely</sys_created_by><sys_created_on>2020-06-10 12:00:53</sys_created_on><sys_customer_update>false</sys_customer_update><sys_id>3dcec3f1dbd5d01058f25c88dc96190d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_wihp_slack_slack_id</sys_name><sys_package display_value="WH Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package><sys_policy/><sys_replace_on_upgrade>false</sys_replace_on_upgrade><sys_scope display_value="WH Slack">5c338f75dbc2170058f25c88dc961986</sys_scope><sys_update_name>ua_table_licensing_config_3dcec3f1dbd5d01058f25c88dc96190d</sys_update_name><sys_updated_by>whgroup\adaniely</sys_updated_by><sys_updated_on>2020-06-10 12:00:53</sys_updated_on></ua_table_licensing_config></record_update>]]></payload>
+        <payload_hash>1757777849</payload_hash>
+        <record_name>x_wihp_slack_slack_id</record_name>
+        <reverted_from/>
+        <source>081131e1dbdd101058f25c88dc9619b6</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-10 12:00:53</sys_created_on>
+        <sys_id>39cec3f1dbd5d01058f25c88dc96190f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1729e1ac2a20000001</sys_recorded_at>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-06-10 12:00:53</sys_updated_on>
+        <type>Table Subscription Configuration</type>
+        <update_guid>31cec3f113d5d010bf154634912bfc0f</update_guid>
+        <update_guid_history>31cec3f113d5d010bf154634912bfc0f:1757777849</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-10 12:08:40</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_db_object display_value="" name="ua_table_licensing_config">ua_table_licensing_config</sys_db_object>
+        <sys_id>165ff6d00bcd414299ef90d37eb3f919</sys_id>
+        <sys_metadata>3dcec3f1dbd5d01058f25c88dc96190d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_wihp_slack_slack_id</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope_delete display_value="">0584871c1e8e4bd0805876432c40c210</sys_scope_delete>
+        <sys_update_name>ua_table_licensing_config_3dcec3f1dbd5d01058f25c88dc96190d</sys_update_name>
+        <sys_update_version display_value="ua_table_licensing_config_3dcec3f1dbd5d01058f25c88dc96190d">39cec3f1dbd5d01058f25c88dc96190f</sys_update_version>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-06-10 12:08:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

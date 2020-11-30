@@ -17,7 +17,7 @@
         <delete_roles/>
         <dependent/>
         <dependent_on_field/>
-        <display>false</display>
+        <display>true</display>
         <dynamic_creation>false</dynamic_creation>
         <dynamic_creation_script/>
         <dynamic_default_value/>
@@ -49,8 +49,8 @@
         <sys_created_by>whgroup\adaniely</sys_created_by>
         <sys_created_on>2019-07-25 12:27:34</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
-        <sys_id>328e4e2edbba3b4058f25c88dc961994</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_id>929287651b78a0102efe21fbee4bcbd2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Name</sys_name>
         <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy/>
@@ -58,7 +58,7 @@
         <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_dictionary_x_wihp_slack_slack_notifications_name</sys_update_name>
         <sys_updated_by>whgroup\adaniely</sys_updated_by>
-        <sys_updated_on>2019-07-25 12:27:51</sys_updated_on>
+        <sys_updated_on>2020-11-30 16:38:44</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

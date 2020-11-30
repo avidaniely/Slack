@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="DELETE">
+        <active>true</active>
+        <before>false</before>
+        <description/>
+        <flush_cache>false</flush_cache>
+        <name>test</name>
+        <record_for_rollback>false</record_for_rollback>
+        <run_once>true</run_once>
+        <script><![CDATA[ try { 
+ var r = new sn_ws.RESTMessageV2('x_wihp_slack.Slack', 'chat.postMessage');
+ r.setStringParameterNoEscape('channel', 'U018DJ7RYSE');
+ r.setStringParameterNoEscape('text', '122');
+ r.setStringParameterNoEscape('token', 'xoxb-192155881697-1437240927410-S1YYKxxlgAJR5dqrJiyzxgUz');
+
+//override authentication profile 
+//authentication type ='basic'/ 'oauth2'
+//r.setAuthenticationProfile(authentication type, profile name);
+
+//set a MID server name if one wants to run the message on MID
+//r.setMIDServer('MY_MID_SERVER');
+
+//if the message is configured to communicate through ECC queue, either
+//by setting a MID server or calling executeAsync, one needs to set skip_sensor
+//to true. Otherwise, one may get an intermittent error that the response body is null
+//r.setEccParameter('skip_sensor', true);
+
+ var response = r.executeAsync();
+ var responseBody = response.getBody();
+ var httpStatus = response.getStatusCode();
+}
+catch(ex) {
+ var message = ex.message;
+}]]></script>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-10-21 09:53:02</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b0fce360db4ce850780cf9771d961963</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>test</sys_name>
+        <sys_package display_value="WH Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="WH Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_script_fix_b0fce360db4ce850780cf9771d961963</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-10-23 11:52:40</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Slack">5c338f75dbc2170058f25c88dc961986</application>
+        <comments/>
+        <file_path/>
+        <instance_id>ea2e93d70a0aa03a009a2a3ce5e2c441</instance_id>
+        <instance_name>williamhilldev</instance_name>
+        <name>sys_script_fix_b0fce360db4ce850780cf9771d961963</name>
+        <order/>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_fix"&gt;&lt;sys_script_fix action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;before&gt;false&lt;/before&gt;&lt;description/&gt;&lt;flush_cache&gt;false&lt;/flush_cache&gt;&lt;name&gt;test&lt;/name&gt;&lt;record_for_rollback&gt;false&lt;/record_for_rollback&gt;&lt;run_once&gt;true&lt;/run_once&gt;&lt;script&gt;&lt;![CDATA[ try { 
+ var r = new sn_ws.RESTMessageV2('x_wihp_slack.Slack', 'chat.postMessage');
+ r.setStringParameterNoEscape('channel', 'U018DJ7RYSE');
+ r.setStringParameterNoEscape('text', '122');
+ r.setStringParameterNoEscape('token', 'xoxb-192155881697-1437240927410-S1YYKxxlgAJR5dqrJiyzxgUz');
+
+//override authentication profile 
+//authentication type ='basic'/ 'oauth2'
+//r.setAuthenticationProfile(authentication type, profile name);
+
+//set a MID server name if one wants to run the message on MID
+//r.setMIDServer('MY_MID_SERVER');
+
+//if the message is configured to communicate through ECC queue, either
+//by setting a MID server or calling executeAsync, one needs to set skip_sensor
+//to true. Otherwise, one may get an intermittent error that the response body is null
+//r.setEccParameter('skip_sensor', true);
+
+ var response = r.executeAsync();
+ var responseBody = response.getBody();
+ var httpStatus = response.getStatusCode();
+}
+catch(ex) {
+ var message = ex.message;
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_fix&lt;/sys_class_name&gt;&lt;sys_created_by&gt;whgroup\adaniely&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-10-21 09:53:02&lt;/sys_created_on&gt;&lt;sys_customer_update&gt;false&lt;/sys_customer_update&gt;&lt;sys_id&gt;b0fce360db4ce850780cf9771d961963&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;test&lt;/sys_name&gt;&lt;sys_package display_value="WH Slack" source="x_wihp_slack"&gt;5c338f75dbc2170058f25c88dc961986&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_replace_on_upgrade&gt;false&lt;/sys_replace_on_upgrade&gt;&lt;sys_scope display_value="WH Slack"&gt;5c338f75dbc2170058f25c88dc961986&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_fix_b0fce360db4ce850780cf9771d961963&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;whgroup\adaniely&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-10-23 11:52:40&lt;/sys_updated_on&gt;&lt;unloadable&gt;false&lt;/unloadable&gt;&lt;/sys_script_fix&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>570400760</payload_hash>
+        <record_name>test</record_name>
+        <reverted_from/>
+        <source>081131e1dbdd101058f25c88dc9619b6</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-10-23 11:52:40</sys_created_on>
+        <sys_id>ad8b5a1ddb8cac50780cf9771d9619dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>175554dbf780000001</sys_recorded_at>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-10-23 11:52:40</sys_updated_on>
+        <type>Fix Script</type>
+        <update_guid>258b5a1d188cac50b0795f4e3fdb11dd</update_guid>
+        <update_guid_history>258b5a1d188cac50b0795f4e3fdb11dd:570400760,ca7bde1d6c8cac50249009a76a16e3d0:1932950504,a9fca768a30ce8501109cc753a5bc63f:-1194506259</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-09 20:35:09</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_db_object display_value="" name="sys_script_fix">sys_script_fix</sys_db_object>
+        <sys_id>6a47013841784ed89c2de88778994a24</sys_id>
+        <sys_metadata>b0fce360db4ce850780cf9771d961963</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>test</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope_delete display_value="">0584871c1e8e4bd0805876432c40c210</sys_scope_delete>
+        <sys_update_name>sys_script_fix_b0fce360db4ce850780cf9771d961963</sys_update_name>
+        <sys_update_version display_value="sys_script_fix_b0fce360db4ce850780cf9771d961963">ad8b5a1ddb8cac50780cf9771d9619dd</sys_update_version>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-09 20:35:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

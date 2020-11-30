@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_param_defs">
+    <sys_rest_message_fn_param_defs action="DELETE">
+        <name>Users</name>
+        <order>100</order>
+        <rest_message_function display_value="conversations.open">a83b549adb1d5410780cf9771d961914</rest_message_function>
+        <sys_class_name>sys_rest_message_fn_param_defs</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-11 12:15:13</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>547b949adb1d5410780cf9771d961992</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Users</sys_name>
+        <sys_package display_value="WH Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="WH Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_rest_message_fn_param_defs_547b949adb1d5410780cf9771d961992</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-06-11 12:15:13</sys_updated_on>
+        <value>${usersArray}</value>
+    </sys_rest_message_fn_param_defs>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Slack">5c338f75dbc2170058f25c88dc961986</application>
+        <comments/>
+        <file_path/>
+        <instance_id>ea2e93d70a0aa03a009a2a3ce5e2c441</instance_id>
+        <instance_name>williamhilldev</instance_name>
+        <name>sys_rest_message_fn_param_defs_547b949adb1d5410780cf9771d961992</name>
+        <order/>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_param_defs"><sys_rest_message_fn_param_defs action="INSERT_OR_UPDATE"><name>Users</name><order>100</order><rest_message_function display_value="conversations.open">a83b549adb1d5410780cf9771d961914</rest_message_function><sys_class_name>sys_rest_message_fn_param_defs</sys_class_name><sys_created_by>whgroup\adaniely</sys_created_by><sys_created_on>2020-06-11 12:15:13</sys_created_on><sys_customer_update>false</sys_customer_update><sys_id>547b949adb1d5410780cf9771d961992</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Users</sys_name><sys_package display_value="WH Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package><sys_policy/><sys_replace_on_upgrade>false</sys_replace_on_upgrade><sys_scope display_value="WH Slack">5c338f75dbc2170058f25c88dc961986</sys_scope><sys_update_name>sys_rest_message_fn_param_defs_547b949adb1d5410780cf9771d961992</sys_update_name><sys_updated_by>whgroup\adaniely</sys_updated_by><sys_updated_on>2020-06-11 12:15:13</sys_updated_on><value>${usersArray}</value></sys_rest_message_fn_param_defs></record_update>]]></payload>
+        <payload_hash>-1752877359</payload_hash>
+        <record_name>Users</record_name>
+        <reverted_from/>
+        <source>081131e1dbdd101058f25c88dc9619b6</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-11 12:15:13</sys_created_on>
+        <sys_id>9dabd49adb1d5410780cf9771d961922</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>172a34e3e3b0000001</sys_recorded_at>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-06-11 12:15:13</sys_updated_on>
+        <type>HTTP Query Parameters</type>
+        <update_guid>95abd49adc1d541071afceccda53d522</update_guid>
+        <update_guid_history>95abd49adc1d541071afceccda53d522:-1752877359</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-11 12:17:00</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_db_object display_value="" name="sys_rest_message_fn_param_defs">sys_rest_message_fn_param_defs</sys_db_object>
+        <sys_id>1ca0d059bbbf40d38454f00b9a285cd1</sys_id>
+        <sys_metadata>547b949adb1d5410780cf9771d961992</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Users</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_parent display_value="conversations.open">a83b549adb1d5410780cf9771d961914</sys_parent>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope_delete display_value="">0584871c1e8e4bd0805876432c40c210</sys_scope_delete>
+        <sys_update_name>sys_rest_message_fn_param_defs_547b949adb1d5410780cf9771d961992</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_fn_param_defs_547b949adb1d5410780cf9771d961992">9dabd49adb1d5410780cf9771d961922</sys_update_version>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-06-11 12:17:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

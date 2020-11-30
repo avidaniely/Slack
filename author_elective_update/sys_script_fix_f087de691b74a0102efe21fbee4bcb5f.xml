@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="DELETE">
+        <active>true</active>
+        <before>false</before>
+        <description/>
+        <flush_cache>false</flush_cache>
+        <name>test response</name>
+        <record_for_rollback>false</record_for_rollback>
+        <run_once>true</run_once>
+        <script/>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-30 13:00:50</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>f087de691b74a0102efe21fbee4bcb5f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>test response</sys_name>
+        <sys_package display_value="WH Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="WH Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_script_fix_f087de691b74a0102efe21fbee4bcb5f</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-30 13:00:50</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Slack">5c338f75dbc2170058f25c88dc961986</application>
+        <comments/>
+        <file_path/>
+        <instance_id>ea2e93d70a0aa03a009a2a3ce5e2c441</instance_id>
+        <instance_name>williamhilldev</instance_name>
+        <name>sys_script_fix_f087de691b74a0102efe21fbee4bcb5f</name>
+        <order/>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix"><sys_script_fix action="INSERT_OR_UPDATE"><active>true</active><before>false</before><description/><flush_cache>false</flush_cache><name>test response</name><record_for_rollback>false</record_for_rollback><run_once>true</run_once><script/><sys_class_name>sys_script_fix</sys_class_name><sys_created_by>whgroup\adaniely</sys_created_by><sys_created_on>2020-11-30 13:00:50</sys_created_on><sys_customer_update>false</sys_customer_update><sys_id>f087de691b74a0102efe21fbee4bcb5f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>test response</sys_name><sys_package display_value="WH Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package><sys_policy/><sys_replace_on_upgrade>false</sys_replace_on_upgrade><sys_scope display_value="WH Slack">5c338f75dbc2170058f25c88dc961986</sys_scope><sys_update_name>sys_script_fix_f087de691b74a0102efe21fbee4bcb5f</sys_update_name><sys_updated_by>whgroup\adaniely</sys_updated_by><sys_updated_on>2020-11-30 13:00:50</sys_updated_on><unloadable>false</unloadable></sys_script_fix></record_update>]]></payload>
+        <payload_hash>1775515837</payload_hash>
+        <record_name>test response</record_name>
+        <reverted_from/>
+        <source>081131e1dbdd101058f25c88dc9619b6</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-30 13:00:50</sys_created_on>
+        <sys_id>f68792651b74a0102efe21fbee4bcb9e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>176193dd26b0000001</sys_recorded_at>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-30 13:00:50</sys_updated_on>
+        <type>Fix Script</type>
+        <update_guid>be879265c274a010eaeb98f8c2f46c9d</update_guid>
+        <update_guid_history>be879265c274a010eaeb98f8c2f46c9d:1775515837</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-30 13:14:18</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_db_object display_value="" name="sys_script_fix">sys_script_fix</sys_db_object>
+        <sys_id>4cf288f4b5f9482898f92950c9586640</sys_id>
+        <sys_metadata>f087de691b74a0102efe21fbee4bcb5f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>test response</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope_delete display_value="">0584871c1e8e4bd0805876432c40c210</sys_scope_delete>
+        <sys_update_name>sys_script_fix_f087de691b74a0102efe21fbee4bcb5f</sys_update_name>
+        <sys_update_version display_value="sys_script_fix_f087de691b74a0102efe21fbee4bcb5f">f68792651b74a0102efe21fbee4bcb9e</sys_update_version>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-30 13:14:18</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -3,241 +3,377 @@
         <access>public</access>
         <active>true</active>
         <api_name>x_wihp_slack.SlackMessage</api_name>
+        <caller_access/>
         <client_callable>false</client_callable>
         <description/>
         <name>SlackMessage</name>
         <script><![CDATA[var SlackMessage = Class.create();
 SlackMessage.prototype = {
-	LOGGER_SOURCE: "SLACK",
-	
-	initialize: function() {
-		this._addDebugMsg("initialize!");
-		this.userNameField = gs.getProperty('x_wihp_slack.slack_message.user.name.field');
-		this.testChannel = gs.getProperty('slack_message.test.channel')||false;
-		this.debugMsg="";
-		this.endpoint = gs.getProperty('slack_message.default_endpoint');
-		this.method="post";
-		this.payload = {
-			channels:"",
-			username:gs.getProperty('slack_message.default_username'),
-			text: "",
-			attachments: []
+    LOGGER_SOURCE: "SLACK",
+
+    initialize: function() {
+        this._addDebugMsg("initialize!");
+        this.BotUserOAuthAccessToken = gs.getProperty('x_wihp_slack.slack_message.Bot.User.OAuth.Access.Token')||false;
+        this.debugMsg = "";
+        this.Webhook_URL = gs.getProperty('x_wihp_slack.slack_message.Webhook.URL');
+        this.method = "post";
+        this.payload = {
+            channels: "",
+            username: gs.getProperty('slack_message.default_username'),
+            text: "",
+            attachments: [],
+			blocks:[]
 			
-		};
-		if (gs.getProperty('slack_message.default_icon_url') != '') {
-			this.payload.icon_url = gs.getProperty('slack_message.default_icon_url');
-		}
-		else if (gs.getProperty('slack_message.default_icon_emoji') != '') {
-			this.payload.icon_emoji = gs.getProperty('slack_message.default_icon_emoji');
-		}
-	},
-	
-	
-	_addDebugMsg: function(msg) {
-		this.debugMsg+="\n"+msg;
-	},
-	
-	executeDebug :function (){
-		gs.info(this.debugMsg, this.LOGGER_SOURCE);
+
+        };
+        if (gs.getProperty('slack_message.default_icon_url') != '') {
+            this.payload.icon_url = gs.getProperty('slack_message.default_icon_url');
+        } else if (gs.getProperty('slack_message.default_icon_emoji') != '') {
+            this.payload.icon_emoji = gs.getProperty('slack_message.default_icon_emoji');
+        }
+    },
+
+
+    setResponseURL : function (responseURL){
+        this.responseURL=responseURL;
+    },
+
+    _addDebugMsg: function(msg) {
+        this.debugMsg += "\n" + msg;
+    },
+
+    executeDebug: function() {
+        gs.info(this.debugMsg, this.LOGGER_SOURCE);
+
+    },
+
+
+    checkCondition: function(recordGR) {
 		
+        var tu = new GlideTableHierarchy(recordGR.getTableName());
+        var tables = tu.getTables();
+        var script = "";
+        var cond = new GlideRecord('x_wihp_slack_slack_notifications');
+        cond.addActiveQuery();
+        cond.addQuery('table', 'IN', tables);
+        cond.query();
+        while (cond.next()) {
+            if (GlideFilter.checkRecord(recordGR, cond.filter_condition)) {
+                if (recordGR.operation() == "insert" && cond.getValue('inserted') == true) {
+                    this.execute(cond, recordGR);
+                }
+                if (recordGR.operation() == "update" && cond.getValue('updated') == true) {
+                    this.execute(cond, recordGR);
+
+                }
+
+            }
+        }
+    },
+
+
+    sendExternal: function(text, channels) {
+        this._addDebugMsg("execute text: " + text + "  channels " + channels);
+
+        if (this.testChannel) {
+            this._send(text, this.testChannel);
+        } else {
+
+            //get channel list
+            var channelsArr = channels.split(",");
+            for (var i = 0; i < channelsArr.length; i++) {
+                this._send(text, channelsArr[i]);
+            }
+
+        }
+    },
+	
+	
+	formatMessage : function (notificationGR,recoedGR){
+	
+        
+        var messageObj={};
+        messageObj.subject='';
+        messageObj.message='';
+        messageObj.recordID=recoedGR.sys_id;
+        if (notificationGR.getValue('subject')){
+            subject=notificationGR.getValue('subject');
+            messageObj.subject='*'+new x_wihp_slack.RecordToHTMLCustom(recoedGR.getTableName(), recoedGR.getValue('sys_id'), subject).toString()+'*';
+        }
+        if (notificationGR.getValue('message')){
+            message=notificationGR.getValue('message');
+            messageObj.message=new x_wihp_slack.RecordToHTMLCustom(recoedGR.getTableName(), recoedGR.getValue('sys_id'), message).toString();
+        }
+        return messageObj;	
 	},
+	
+    execute: function(notificationGR, recoedGR) {
 
+        var text = this.formatMessage(notificationGR,recoedGR); 
+        if (!notificationGR.channels.nil()){
+            this.sendToCahnnel(notificationGR,text);
+        }
+        if (!notificationGR.users_groups_in_fields.nil()||!notificationGR.users.nil()){
+            this.sendPrivare(notificationGR,text,recoedGR);
 
-	checkCondition : function (recordGR){
+        }
 
-		var tu = new GlideTableHierarchy (recordGR.getTableName());
-		var tables = tu.getTables();
+        return true;
+    },
+
+    sendPrivare :function (notificationGR,text,recoedGR){
+
+        var userList=[];
+        if (!notificationGR.users_groups_in_fields.nil()){
+            var users_groups_in_fields = notificationGR.users_groups_in_fields;
+             var usersArr = users_groups_in_fields.split(",");
+             for (var i = 0; i < usersArr.length; i++) {
+                 var userSlackId = this._getUserSlackIDByFieldName(usersArr[i],recoedGR);
+                if (userSlackId)
+                 userList.push(userSlackId);
+            }
+        }
+        if (!notificationGR.users.nil()){
+            var users = notificationGR.users;
+             var usersArr = users.split(",");
+            for (var i = 0; i < usersArr.length; i++) {
+              var userSlackId = this._getUserSlackID(usersArr[i]);
+                 if (userSlackId)
+                    userList.push(userSlackId);
+            }
+        }
+
+        var arrayUtil = new global.ArrayUtil();
+        userList = arrayUtil.unique(userList);
+
+        for (var k = 0; k < userList.length; k++) {
+            if(this._hasSubscription(userList[k],notificationGR.sys_id)){
+                this._postPrivateMessage(text,userList[k],notificationGR);
+            }       
+        }
+
+      
+    },
+
+    sendToCahnnel :function (notificationGR,text){
+
+        var channelsArr = notificationGR.channels.split(",");       
+        for (var i = 0; i < channelsArr.length; i++) {
+            var channelID = channelsArr[i];
+            var slackChannel = new GlideRecord('x_wihp_slack_slack_channel');
+            slackChannel.addQuery("sys_id",channelsArr[i]);
+            slackChannel.addQuery("is_channel",true);
+            slackChannel.addQuery("is_archived",false);
+            slackChannel.query();   
+            if(!slackChannel.hasNext())
+                continue;
+            else{
+                slackChannel.next();
+                this._send(notificationGR,text, slackChannel.name);
+            }
+            this._send(notificationGR,text, channelsArr[i]);
+        }
+    },
 
 	
-		var script="";
-		var cond = new GlideRecord('x_wihp_slack_slack_notifications');
-		cond.addActiveQuery();
-		cond.addQuery('table','IN',tables);
-		cond.query();
-		while (cond.next()) {
+	_hasSubscription: function(userID,notificationID) {
+		var grXWSUM2USN = new GlideRecord('x_wihp_slack_unsubscribe_m2m_users_slack_notifications');
+            grXWSUM2USN.addQuery('slack_notifications', notificationID);
+            grXWSUM2USN.addQuery('user.x_wihp_slack_slack_id', userID);
+            grXWSUM2USN.query();
+            return !grXWSUM2USN.hasNext();
+    },
 
 
+    sendMessage : function (UserGR,notificationGR,RecordGR){
+
+        if(UserGR&&notificationGR&&RecordGR){
+            var text = this.formatMessage(notificationGR,RecordGR);
+            this._postPrivateMessage (text,this._getUserSlackID(UserGR.getValue('sys_id')),notificationGR);
+        }
+    },
+    
+
+
+    testMessage : function (UserID,notificationID,RecordID,recordTable){
+
+        var grXWSSN = new GlideRecord('x_wihp_slack_slack_notifications');
+        grXWSSN.get(notificationID);
+        var gr = new GlideRecord(recordTable);
+        gr.get(RecordID);
+
+        if(UserID&&grXWSSN&&gr){
+            var text = this.formatMessage(grXWSSN,gr);
+            this._postPrivateMessage (text,this._getUserSlackID(UserID),grXWSSN);
+        }
+    },
+	
+
+
+    _postPrivateMessage: function(text,user,notificationGR) {
+
+		var blocks = this._getBlock(text,notificationGR,"private");
+        try {
 			
-			if(GlideFilter.checkRecord(recordGR, cond.filter_condition)){
-				if (recordGR.operation() == "insert" && cond.getValue('inserted')==true){
-					this.execute(cond,recordGR);		
-				}
-				if (recordGR.operation() == "update" && cond.getValue('updated')==true){
-					this.execute(cond,recordGR);
-					
-				}
-					
-			}
-	}
+            var r = new sn_ws.RESTMessageV2('x_wihp_slack.Slack', 'chat.postMessage');
+            r.setStringParameterNoEscape('channel',user );
+            r.setStringParameterNoEscape('attachments', '');
+            r.setStringParameterNoEscape('text',encodeURIComponent(JSON.stringify(text.subject)));
+			r.setStringParameterNoEscape('blocks',encodeURIComponent(JSON.stringify(blocks)) );
+            r.setStringParameterNoEscape('token', this.BotUserOAuthAccessToken);
+            r.executeAsync();
+        } catch (ex) {
+            var message = ex.message;
+			this.executeDebug();
+        }
+    },
+
+   
+    _getUserSlackID: function(userID) {
+
+        var UserGR = new GlideRecord('sys_user');
+        if (UserGR.get(userID)) {
+            return UserGR.getValue('x_wihp_slack_slack_id');
+        }
+    },
 
 
-	},
 
-
-	sendExternal: function (text, channels) {
-		this._addDebugMsg("execute text: "+text+"  channels "+channels);
-	
-		if(this.testChannel){
-			this._send(text, this.testChannel);
-		}
-			
-		else{
-
-			//get channel list
-			var channelsArr = channels.split(",");
-			for (var i=0; i< channelsArr.length; i++) {
-				this._send(text, channelsArr[i]);
-			}
-
-		}
-	},
-
-	execute: function (conditionGR,tableGR) {
-
-
-		this.conditionGR=conditionGR;
-		this.tableGR=tableGR;
-		var userList = [];
-
-		var text = new x_wihp_slack.RecordToHTMLCustom(this.tableGR.getTableName(),this.tableGR.getValue('sys_id'),this.conditionGR.getValue('message')).toString();
-		var channels = this.conditionGR.slack_channels;
-		var users_groups_in_fields= this.conditionGR.users_groups_in_fields;
-		var userdInList = this.conditionGR.users;
-		var groupsInList =this.conditionGR.groups 
+    _getUserSlackIDByFieldName: function(fieldName,recoedGR) {
 		
-		
-		if(this.testChannel){
-
-			this._send(text, this.testChannel);
-		}
-			
-		else{
-
-			//get channel list
-			var channelsArr = channels.split(",");
-			for (var i=0; i< channelsArr.length; i++) {
-				this._send(text, channelsArr[i]);
-			}
+    
+        var fieldsArr = fieldName.split('.');
+        for(var i=0; i<fieldsArr.length-1;i++){
+            recoedGR= recoedGR[fieldsArr[i]].getRefRecord();
+        }
+        var userID = recoedGR[fieldsArr[fieldsArr.length-1]];
 
 
-			//get user list
-
-			if(users_groups_in_fields!=""){
-				var usersArr = users_groups_in_fields.split(",");		
-				for (var i=0; i< usersArr.length; i++) {
-					var user= this._getUserCNByFieldName(usersArr[i]);
-					if(user)
-						userList.push(user);
-				
-				}
-			}
-
-			if(userdInList!=""){
-				var usersListArr = userdInList.split(",");		
-				for (var i=0; i< usersListArr.length; i++) {
-					var user= this._getUserCNByID(usersListArr[i]);
-					if (user)
-						userList.push(user);
-				}
-			}
+        if (userID){
+            var UserGR = new GlideRecord('sys_user');
+            if (UserGR.get(userID)) {
+                return UserGR.getValue('x_wihp_slack_slack_id');
+            }
+        }
+        return null;
+    },
 
 
-			if(groupsInList!=""){
-				var groupsInListArr = groupsInList.split(",");	
-				for (var i=0; i< groupsInListArr.length; i++) {
-					var arr = this._getGroupMembersCN(groupsInListArr[i]);
-					if(arr)
-					var  userList = userList.concat(arr);
-				}
-			}
-			
-			var arrayUtil = new global.ArrayUtil();
-    		userList = arrayUtil.unique(userList);
 
-		//	gs.info("Users to send: "+ userList.join());
+    _send: function(notificationGR,text,slackChannel) {
 
-			var arrLength = userList.length;
+        // Set the text and channel (or fall back to defaults)
+ //       this.payload.text = text || this.payload.text;
+        this.payload.channel = slackChannel.toString();//channel || this.payload.channel;
+		this.payload.blocks = this._getBlock(text,notificationGR,'channel');
 
+        // Encode the payload as JSON
+        var myjson = new global.JSON();
+        var encoded_payload = myjson.encode(this.payload);
+        //         // Create and send the REST Message+
+        this._addDebugMsg("BODY to be Submitted: " + encoded_payload);
+        this._addDebugMsg("execute text: " + text + "  channel/user " + slackChannel.toString());
+        var r = new sn_ws.RESTMessageV2('x_wihp_slack.Slack', 'Post message');
+        r.setEndpoint(this.Webhook_URL);
+        r.setRequestBody(encoded_payload);
+        r.executeAsync();
+        this.executeDebug();
 
-			for (var k=0 ; k<arrLength; k++) {
-				this._send(text, userList[k]);
-			}
-
-		}
-		
-	},
-
-
-	_getGroupMembersCN: function(groupID){
-
-		var members =[];
-		var UserGR = new GlideRecord ('sys_user_grmember');
-		UserGR.addQuery('group',groupID);
-		UserGR.query();
-		while (UserGR.next()){
-			var memberCN = this._getUserCNByID(UserGR.user.sys_id);
-			members.push(memberCN);
-		}
-		if(members.length>0)
-			return members;
-
-		return null;
-	},
+    },
 
 	
+	_getBlock : function (text,notificationGR,type){
 
-	_getUserCNByID: function(userID){
+
+        var buttonObj = this._getButtons(notificationGR,text); 
+		var block = [
+            {
+                "type": "divider"
+            },
+            {
+                "type": "section",
+                "text": {
+                    "type": "mrkdwn",
+                    "text": text.subject+'\n'+text.message
+                },
+                "accessory": {
+                    "type": "image",
+                    "image_url":gs.getProperty('glide.servlet.uri') +'/wh_logo.png',
+                    "alt_text": "Service-Now"
+                }
+            },
+        ];
+
+        if (buttonObj&&type=='private')
+            block.push(buttonObj);
+
+        
+        return block;
+        
+
+    },
+    
+
+    _getButtons : function (notificationGR,text){
+
+        if(notificationGR.buttons.nil()&&!notificationGR.include_unsubscribed){
+            return;
+        }
+
+        var obj ={};
+        obj.type="actions";
+        obj.elements=[];
+        if (!notificationGR.buttons.nil()){
+            var buttonArr = notificationGR.buttons.split(',');
+            for (var i=0; i < buttonArr.length; i++) {
+
+                var grXWSB = new GlideRecord('x_wihp_slack_buttons');
+                if (!grXWSB.get(buttonArr[i])){
+                    continue;
+                }
+                var bottonObj ={};
+                bottonObj.type="button";
+				if(grXWSB.getValue('style'))
+					bottonObj.style=grXWSB.getValue('style');
+                bottonObj.text={};
+                bottonObj.text.type="plain_text";
+                bottonObj.text.text=grXWSB.getValue('text');
+                bottonObj.text.emoji=true;
+                bottonObj.value=grXWSB.getValue('value');
+                bottonObj.action_id=notificationGR.sys_id.toString()+'.'+grXWSB.getValue('value')+'.'+text.recordID.toString();
+                obj.elements.push(bottonObj);
+            }
+        }
+
+        
 
 
-		var UserGR = new GlideRecord ('sys_user');
-		if (UserGR.get(userID)){
-			return "@"+UserGR.getValue(this.userNameField);
+        if (notificationGR.include_unsubscribed){
+			var bottonObj ={};
+            bottonObj.type="button";
+			bottonObj.style='danger';
+            bottonObj.text={};
+            bottonObj.text.type="plain_text";
+            bottonObj.text.text='Unsubscribe';
+            bottonObj.text.emoji=true;
+            bottonObj.value='Unsubscribe';
+            bottonObj.action_id=notificationGR.sys_id.toString()+'.Unsubscribe.'+text.recordID.toString();
+            obj.elements.push(bottonObj);
 		}
-	},
+
+        return obj;
+
+    },
 
 
-
-	_getUserCNByFieldName :function (FieldName){
-		var userID = this.tableGR.getValue(FieldName);
-		var UserGR = new GlideRecord ('sys_user');
-		if (UserGR.get(userID)){
-			return "@"+UserGR.getValue(this.userNameField);
-		}
-		return null;
-	},
-	
-	
-	
-	_send: function (text, channel) {
-		
-		// Set the text and channel (or fall back to defaults)
-		this.payload.text = text || this.payload.text;
-		this.payload.channel = channel || this.payload.channel;
-		
-		// Encode the payload as JSON
-		var myjson = new global.JSON();
-		var encoded_payload = myjson.encode(this.payload);
-		
-		//         // Create and send the REST Message+
-		this._addDebugMsg("BODY to be Submitted: " + encoded_payload);
-		this._addDebugMsg("execute text: "+text+"  channel/user "+channel);
-		var r = new sn_ws.RESTMessageV2('x_wihp_slack.Slack', 'Post message');
-		r.setEndpoint(gs.getProperty('slack_message.default_endpoint'));
-		r.setRequestBody(encoded_payload);
-		r.executeAsync();
-		this.executeDebug();
-
-	},
-
-
-	'type': 'SlackMessage'
+    'type': 'SlackMessage'
 };]]></script>
         <sys_class_name>sys_script_include</sys_class_name>
         <sys_created_by>whgroup\adaniely</sys_created_by>
         <sys_created_on>2018-05-14 09:34:04</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
         <sys_id>f29743f9dbc2170058f25c88dc9619a1</sys_id>
-        <sys_mod_count>212</sys_mod_count>
+        <sys_mod_count>513</sys_mod_count>
         <sys_name>SlackMessage</sys_name>
         <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy>protected</sys_policy>
@@ -245,6 +381,6 @@ SlackMessage.prototype = {
         <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_script_include_f29743f9dbc2170058f25c88dc9619a1</sys_update_name>
         <sys_updated_by>whgroup\adaniely</sys_updated_by>
-        <sys_updated_on>2019-08-15 10:40:22</sys_updated_on>
+        <sys_updated_on>2020-11-30 13:44:31</sys_updated_on>
     </sys_script_include>
 </record_update>

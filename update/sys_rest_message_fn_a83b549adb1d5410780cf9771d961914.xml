@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="INSERT_OR_UPDATE">
+        <authentication_type>no_authentication</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content>users=${users}</content>
+        <function_name>conversations.open</function_name>
+        <http_method>post</http_method>
+        <lock>false</lock>
+        <oauth2_profile display_value="Slack OAuth default_profile">3ca5c115db11941458f25c88dc96190c</oauth2_profile>
+        <protocol_name/>
+        <qualified_name>WH Slack [ conversations.open ]</qualified_name>
+        <rest_endpoint>https://slack.com/api/conversations.open</rest_endpoint>
+        <rest_message display_value="WH Slack">00d53261db19501058f25c88dc961956</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-11 12:13:40</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>a83b549adb1d5410780cf9771d961914</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>conversations.open</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_rest_message_fn_a83b549adb1d5410780cf9771d961914</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-06-11 12:19:08</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+</record_update>

@@ -2,7 +2,7 @@
     <sys_properties_category_m2m action="INSERT_OR_UPDATE">
         <category display_value="Slack properties">f8a9c2a6db82970058f25c88dc9619bb</category>
         <order>500</order>
-        <property display_value="slack_message.default_endpoint" name="slack_message.default_endpoint">80ce2b39db46170058f25c88dc9619fb</property>
+        <property display_value="x_wihp_slack.slack_message.Webhook.URL" name="x_wihp_slack.slack_message.Webhook.URL">80ce2b39db46170058f25c88dc9619fb</property>
         <sys_class_name>sys_properties_category_m2m</sys_class_name>
         <sys_created_by>whgroup\adaniely</sys_created_by>
         <sys_created_on>2018-05-16 12:57:12</sys_created_on>

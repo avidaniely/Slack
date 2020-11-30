@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="DELETE">
+        <active>true</active>
+        <before>false</before>
+        <description/>
+        <flush_cache>false</flush_cache>
+        <name>Slack ID</name>
+        <record_for_rollback>false</record_for_rollback>
+        <run_once>true</run_once>
+        <script><![CDATA[var grSysUser = new GlideRecord('sys_user');
+grSysUser.addEncodedQuery("x_wihp_slack_slack_idISEMPTY^last_login_timeONLast 12 months@javascript:gs.beginningOfLast12Months()@javascript:gs.endOfLast12Months()^active=true");
+grSysUser.setLimit('90');
+grSysUser.query();
+while (grSysUser.next()) {
+
+
+	
+    try {
+        var r = new sn_ws.RESTMessageV2('x_wihp_slack.WH Slack', 'Get user details');
+        r.setStringParameterNoEscape('token', gs.getProperty('x_wihp_slack.slack_message.OAuth.Access.Token'));
+        r.setStringParameterNoEscape('email', grSysUser.getValue('email'));
+        var response = r.execute();
+        var responseBody = response.getBody();
+        var httpStatus = response.getStatusCode();
+        if (httpStatus == '200')
+            gs.info(grSysUser.getValue('name') + " Slack ID has changed");
+        var obj = JSON.parse(responseBody);
+        grSysUser.x_wihp_slack_slack_id = obj.user.id;
+        grSysUser.update();
+    } catch (ex) {
+        var message = ex.message;
+    }
+
+
+
+    //	var id = getSlackID (grSysUser.getValue('email'));
+    //	gs.log(id);
+    // 	grSysUser.u_slack_id= id;
+    // 	grSysUser.setWorkflow(false); //Do not run business rules assessment response
+    // 	grSysUser.autoSysFields(false); //Do not update system fields
+    // 	grSysUser.update();
+
+}
+
+
+
+
+// function getSlackID(email) {
+
+//     try {
+//         var r = new sn_ws.RESTMessageV2('Slack Users', 'by email ');
+//         r.setStringParameterNoEscape('token', 'xoxp-2443045155-303572565095-1176937203620-39b802d25b4ddd7f411042fdc54160e1');
+//         r.setStringParameterNoEscape('email', email);
+
+//         //override authentication profile 
+//         //authentication type ='basic'/ 'oauth2'
+//         //r.setAuthenticationProfile(authentication type, profile name);
+
+//         //set a MID server name if one wants to run the message on MID
+//         //r.setMIDServer('MY_MID_SERVER');
+
+//         //if the message is configured to communicate through ECC queue, either
+//         //by setting a MID server or calling executeAsync, one needs to set skip_sensor
+//         //to true. Otherwise, one may get an intermittent error that the response body is null
+//         //r.setEccParameter('skip_sensor', true);
+
+//         var response = r.execute();
+//         var responseBody = response.getBody();
+//         var httpStatus = response.getStatusCode();
+//     } catch (ex) {
+//         var message = ex.message;
+//     }
+
+//     var parser = new JSONParser();
+//     var js = parser.parse(responseBody);
+
+
+//     return js.user.team_id;
+
+// }]]></script>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-10 12:36:15</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7bd6d7bddbd5d01058f25c88dc9619c0</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Slack ID</sys_name>
+        <sys_package display_value="WH Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="WH Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_script_fix_7bd6d7bddbd5d01058f25c88dc9619c0</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-06-10 12:44:48</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Slack">5c338f75dbc2170058f25c88dc961986</application>
+        <comments/>
+        <file_path/>
+        <instance_id>ea2e93d70a0aa03a009a2a3ce5e2c441</instance_id>
+        <instance_name>williamhilldev</instance_name>
+        <name>sys_script_fix_7bd6d7bddbd5d01058f25c88dc9619c0</name>
+        <order/>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_fix"&gt;&lt;sys_script_fix action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;before&gt;false&lt;/before&gt;&lt;description/&gt;&lt;flush_cache&gt;false&lt;/flush_cache&gt;&lt;name&gt;Slack ID&lt;/name&gt;&lt;record_for_rollback&gt;false&lt;/record_for_rollback&gt;&lt;run_once&gt;true&lt;/run_once&gt;&lt;script&gt;&lt;![CDATA[var grSysUser = new GlideRecord('sys_user');
+grSysUser.addEncodedQuery("x_wihp_slack_slack_idISEMPTY^last_login_timeONLast 12 months@javascript:gs.beginningOfLast12Months()@javascript:gs.endOfLast12Months()^active=true");
+grSysUser.setLimit('90');
+grSysUser.query();
+while (grSysUser.next()) {
+
+
+	
+    try {
+        var r = new sn_ws.RESTMessageV2('x_wihp_slack.WH Slack', 'Get user details');
+        r.setStringParameterNoEscape('token', gs.getProperty('x_wihp_slack.slack_message.OAuth.Access.Token'));
+        r.setStringParameterNoEscape('email', grSysUser.getValue('email'));
+        var response = r.execute();
+        var responseBody = response.getBody();
+        var httpStatus = response.getStatusCode();
+        if (httpStatus == '200')
+            gs.info(grSysUser.getValue('name') + " Slack ID has changed");
+        var obj = JSON.parse(responseBody);
+        grSysUser.x_wihp_slack_slack_id = obj.user.id;
+        grSysUser.update();
+    } catch (ex) {
+        var message = ex.message;
+    }
+
+
+
+    //	var id = getSlackID (grSysUser.getValue('email'));
+    //	gs.log(id);
+    // 	grSysUser.u_slack_id= id;
+    // 	grSysUser.setWorkflow(false); //Do not run business rules assessment response
+    // 	grSysUser.autoSysFields(false); //Do not update system fields
+    // 	grSysUser.update();
+
+}
+
+
+
+
+// function getSlackID(email) {
+
+//     try {
+//         var r = new sn_ws.RESTMessageV2('Slack Users', 'by email ');
+//         r.setStringParameterNoEscape('token', 'xoxp-2443045155-303572565095-1176937203620-39b802d25b4ddd7f411042fdc54160e1');
+//         r.setStringParameterNoEscape('email', email);
+
+//         //override authentication profile 
+//         //authentication type ='basic'/ 'oauth2'
+//         //r.setAuthenticationProfile(authentication type, profile name);
+
+//         //set a MID server name if one wants to run the message on MID
+//         //r.setMIDServer('MY_MID_SERVER');
+
+//         //if the message is configured to communicate through ECC queue, either
+//         //by setting a MID server or calling executeAsync, one needs to set skip_sensor
+//         //to true. Otherwise, one may get an intermittent error that the response body is null
+//         //r.setEccParameter('skip_sensor', true);
+
+//         var response = r.execute();
+//         var responseBody = response.getBody();
+//         var httpStatus = response.getStatusCode();
+//     } catch (ex) {
+//         var message = ex.message;
+//     }
+
+//     var parser = new JSONParser();
+//     var js = parser.parse(responseBody);
+
+
+//     return js.user.team_id;
+
+// }]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_fix&lt;/sys_class_name&gt;&lt;sys_created_by&gt;whgroup\adaniely&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-06-10 12:36:15&lt;/sys_created_on&gt;&lt;sys_customer_update&gt;false&lt;/sys_customer_update&gt;&lt;sys_id&gt;7bd6d7bddbd5d01058f25c88dc9619c0&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slack ID&lt;/sys_name&gt;&lt;sys_package display_value="WH Slack" source="x_wihp_slack"&gt;5c338f75dbc2170058f25c88dc961986&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_replace_on_upgrade&gt;false&lt;/sys_replace_on_upgrade&gt;&lt;sys_scope display_value="WH Slack"&gt;5c338f75dbc2170058f25c88dc961986&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_fix_7bd6d7bddbd5d01058f25c88dc9619c0&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;whgroup\adaniely&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-06-10 12:44:48&lt;/sys_updated_on&gt;&lt;unloadable&gt;false&lt;/unloadable&gt;&lt;/sys_script_fix&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>2054924027</payload_hash>
+        <record_name>Slack ID</record_name>
+        <reverted_from/>
+        <source>081131e1dbdd101058f25c88dc9619b6</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-10 12:44:48</sys_created_on>
+        <sys_id>41d85b71db19d01058f25c88dc961980</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1729e42f8960000001</sys_recorded_at>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-06-10 12:44:48</sys_updated_on>
+        <type>Fix Script</type>
+        <update_guid>c5d85b718e19d0107f60a08718d7907f</update_guid>
+        <update_guid_history>c5d85b718e19d0107f60a08718d7907f:2054924027,28881771dd19d01020345a7b62c6932a:945047695,286857fd6fd5d01007e42a611986184e:-819480464,cf1857fddfd5d01017b7b31ebd3ab205:-56482281,8ed79b311a19d010343dae31fa4d7083:-1307152135,76b71331fe19d01064079da2b1bedb73:-2025419383,7fd6d7bdccd5d0107741a125d1684fc1:-2001138773</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-09 20:35:23</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_db_object display_value="" name="sys_script_fix">sys_script_fix</sys_db_object>
+        <sys_id>6be3fb1047644668aeb15267a08c0c24</sys_id>
+        <sys_metadata>7bd6d7bddbd5d01058f25c88dc9619c0</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Slack ID</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope_delete display_value="">0584871c1e8e4bd0805876432c40c210</sys_scope_delete>
+        <sys_update_name>sys_script_fix_7bd6d7bddbd5d01058f25c88dc9619c0</sys_update_name>
+        <sys_update_version display_value="sys_script_fix_7bd6d7bddbd5d01058f25c88dc9619c0">41d85b71db19d01058f25c88dc961980</sys_update_version>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-09 20:35:23</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

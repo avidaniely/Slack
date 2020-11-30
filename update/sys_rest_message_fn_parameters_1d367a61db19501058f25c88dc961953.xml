@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_parameters">
+    <sys_rest_message_fn_parameters action="INSERT_OR_UPDATE">
+        <name>token</name>
+        <rest_message_function display_value="Get user details">22e57a61db19501058f25c88dc961928</rest_message_function>
+        <sys_class_name>sys_rest_message_fn_parameters</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-09 15:35:03</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>1d367a61db19501058f25c88dc961953</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>token</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_rest_message_fn_parameters_1d367a61db19501058f25c88dc961953</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-06-09 15:39:51</sys_updated_on>
+        <type>string</type>
+        <value>xoxp-2443045155-303572565095-1176937203620-39b802d25b4ddd7f411042fdc54160e1</value>
+    </sys_rest_message_fn_parameters>
+</record_update>

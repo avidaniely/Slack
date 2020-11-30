@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element extends="sys_import_set_row" label="imp_slack_channels" max_length="40" name="x_wihp_slack_imp_slack_channels" type="collection">
+        <element label="ID" max_length="40" name="id" type="string"/>
+        <element label="IS archived" max_length="40" name="is_archived" type="string"/>
+        <element label="Is channel" max_length="40" name="is_channel" type="string"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+    </element>
+</database>

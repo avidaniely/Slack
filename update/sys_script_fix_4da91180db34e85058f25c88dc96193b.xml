@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <before>false</before>
+        <description/>
+        <flush_cache>false</flush_cache>
+        <name>Slack channels fix</name>
+        <record_for_rollback>false</record_for_rollback>
+        <run_once>true</run_once>
+        <script><![CDATA[var grXWSSN = new GlideRecord('x_wihp_slack_slack_notifications');
+grXWSSN.addEncodedQuery("slack_channelsISNOTEMPTY");
+grXWSSN.query();
+while (grXWSSN.next()) {
+	var arr= [];
+	var channelsArr=grXWSSN.getValue('slack_channels').split(",");
+	for (var i=0; i< channelsArr.length; i++) {
+		if (getSlackChannelIDByName(channelsArr[i]))
+			arr.push(getSlackChannelIDByName(channelsArr[i]));
+	}
+	if (arr.length>0){
+		grXWSSN.setValue('channels',arr.join());
+		grXWSSN.update();
+	}
+	
+}
+
+
+function getSlackChannelIDByName (name){
+	
+	var grXWSSC = new GlideRecord('x_wihp_slack_slack_channel');
+	grXWSSC.addQuery("name",name);
+	grXWSSC.query();
+	if (grXWSSC.next()) {
+		return grXWSSC.getUniqueValue();
+	}
+	
+	
+	
+}]]></script>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-25 16:40:13</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>4da91180db34e85058f25c88dc96193b</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>Slack channels fix</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_script_fix_4da91180db34e85058f25c88dc96193b</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-26 11:59:15</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+</record_update>

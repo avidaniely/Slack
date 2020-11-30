@@ -54,8 +54,8 @@
         <sys_created_by>whgroup\adaniely</sys_created_by>
         <sys_created_on>2019-07-18 15:49:32</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
-        <sys_id>7589be98dbbeff0058f25c88dc96194c</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_id>529287651b78a0102efe21fbee4bcbd1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Message</sys_name>
         <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy/>
@@ -63,7 +63,7 @@
         <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_dictionary_x_wihp_slack_slack_notifications_message</sys_update_name>
         <sys_updated_by>whgroup\adaniely</sys_updated_by>
-        <sys_updated_on>2019-08-14 10:15:14</sys_updated_on>
+        <sys_updated_on>2020-11-30 16:09:00</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

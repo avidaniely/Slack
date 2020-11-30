@@ -3,6 +3,7 @@
         <access>public</access>
         <active>true</active>
         <api_name>x_wihp_slack.RecordToHTMLCustom</api_name>
+        <caller_access/>
         <client_callable>false</client_callable>
         <description/>
         <name>RecordToHTMLCustom</name>
@@ -52,22 +53,37 @@ RecordToHTMLCustom.prototype = {
         var gr_read = false;
         var regex = /^(.*?)\$\{([^\}]+?)\}(.*)$/;
 		
-		this.pattern = this.pattern.replace(/(?:\r\n|\r|\n)/g, '<br>');
-        
+		this.pattern = this.pattern.replace(/(?:\r\n|\r|\n)/g, '<br>');		        
         // make all our escape substitutions...
         var rr = regex.exec(this.pattern);
         while (rr) {
             var fn = rr[2];
+		//	if (fn.startsWith('slack_script:'))
+		//		continue;
+			
+			
+		//	var fieldType = gr.getElement(fn).getED().getInternalType();
             var fv = this.values[fn];
             if (!fv) {
                 if (!gr_read) {
                     gr.get(this.sys_id);
                     gr_read = true;
                 }
-                fv = gr.getDisplayValue(fn);
+				if(fn.startsWith('slack_script:'))
+					fv=this._evaluateScript(fn.split(':')[1],gr);
+				
+				
+			//	if (fieldType=='journal_input')
+			//		fv = gr[fn].getJournalEntry(1);
+				else{
+					fv = gr.getDisplayValue(fn);		
+				}
+					
+                
                 this.values[fn] = fv;
             }
             this.pattern = rr[1] + fv + rr[3];
+			this.pattern = this.pattern.replace(/(?:\r\n|\r|\n)/g, '<br> ');
             rr = regex.exec(this.pattern);
         }
         
@@ -76,9 +92,34 @@ RecordToHTMLCustom.prototype = {
             this.pattern = '<a href="' + this.table + '.do?sys_id=' + this.sys_id + '"><u>' + this.pattern + '</u></a>';
 		
 		this.pattern = this.pattern.replace(/<br\s*[\/]?>/gi, "\n");
-        
+		
         return this.pattern;
     },
+	
+	
+	_evaluateScript :function (scriptName,gr){
+
+        var grXWSSNS = new GlideRecord('x_wihp_slack_slack_notification_script');
+        grXWSSNS.addQuery("name",scriptName);
+        grXWSSNS.query();
+        if (grXWSSNS.next()) {
+            var evaluator = new GlideScopedEvaluator();
+            evaluator.putVariable('result', "");
+            evaluator.putVariable('current', gr);
+            evaluator.evaluateScript(grXWSSNS, 'script', null);
+            return evaluator.getVariable('result');
+        }
+        return;
+
+
+
+
+		
+		
+		
+		
+	},
+	
     
     type: 'RecordToHTMLCustom'
 }
@@ -88,7 +129,7 @@ RecordToHTMLCustom.prototype = {
         <sys_created_on>2019-07-18 15:56:34</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
         <sys_id>f02b7e5cdbbeff0058f25c88dc961985</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>36</sys_mod_count>
         <sys_name>RecordToHTMLCustom</sys_name>
         <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy>read</sys_policy>
@@ -96,6 +137,6 @@ RecordToHTMLCustom.prototype = {
         <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_script_include_f02b7e5cdbbeff0058f25c88dc961985</sys_update_name>
         <sys_updated_by>whgroup\adaniely</sys_updated_by>
-        <sys_updated_on>2019-07-18 15:56:34</sys_updated_on>
+        <sys_updated_on>2020-11-26 10:08:53</sys_updated_on>
     </sys_script_include>
 </record_update>

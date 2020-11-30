@@ -4,13 +4,13 @@
             <element>name</element>
             <position>0</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>a9d6ffa0db13fb00780cf9771d96195b</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>6c072504db74e85058f25c88dc9619a3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>table</element>
             <position>1</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>25d6ffa0db13fb00780cf9771d96195c</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>e4072504db74e85058f25c88dc9619a4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>.split</element>
             <position>2</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>a9d6ffa0db13fb00780cf9771d96195c</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>6c072504db74e85058f25c88dc9619a4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>active</element>
             <position>3</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>21d6ffa0db13fb00780cf9771d96195d</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>e0072504db74e85058f25c88dc9619a5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -60,13 +60,13 @@
             <element>requested_by</element>
             <position>4</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>a5d6ffa0db13fb00780cf9771d96195d</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>68072504db74e85058f25c88dc9619a5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -74,13 +74,13 @@
             <element>.end_split</element>
             <position>5</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>2dd6ffa0db13fb00780cf9771d96195d</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>ec072504db74e85058f25c88dc9619a5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
@@ -88,223 +88,251 @@
             <element>.begin_split</element>
             <position>6</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>a1d6ffa0db13fb00780cf9771d96195e</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>64072504db74e85058f25c88dc9619a6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>insert</element>
+            <element>inserted</element>
             <position>7</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>29d6ffa0db13fb00780cf9771d96195e</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>e8072504db74e85058f25c88dc9619a6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
-            <sys_user/>
-            <type/>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>inserted</element>
-            <position>8</position>
-            <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>add6ffa0db13fb00780cf9771d96195e</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
-            <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>9</position>
+            <position>8</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>25d6ffa0db13fb00780cf9771d96195f</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>60072504db74e85058f25c88dc9619a7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>update</element>
-            <position>10</position>
-            <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>a9d6ffa0db13fb00780cf9771d96195f</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
-            <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
-            <sys_user/>
-            <type/>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
             <element>updated</element>
-            <position>11</position>
+            <position>9</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>21d6ffa0db13fb00780cf9771d961960</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>e4072504db74e85058f25c88dc9619a7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
-            <position>12</position>
+            <position>10</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>a5d6ffa0db13fb00780cf9771d961960</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>6c072504db74e85058f25c88dc9619a7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>filter_condition</element>
-            <position>13</position>
+            <position>11</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>2dd6ffa0db13fb00780cf9771d961960</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>e0072504db74e85058f25c88dc9619a8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>message_formatting</element>
+            <position>12</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>68072504db74e85058f25c88dc9619a8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>subject</element>
+            <position>13</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>ec072504db74e85058f25c88dc9619a8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>include_unsubscribed</element>
+            <position>14</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>64072504db74e85058f25c88dc9619a9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>message</element>
-            <position>14</position>
+            <position>15</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>a1d6ffa0db13fb00780cf9771d961961</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>e8072504db74e85058f25c88dc9619a9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.begin_split</element>
-            <position>15</position>
+            <position>16</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>29d6ffa0db13fb00780cf9771d961961</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>60072504db74e85058f25c88dc9619aa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>users</element>
-            <position>16</position>
+            <element>buttons</element>
+            <position>17</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>add6ffa0db13fb00780cf9771d961961</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>e4072504db74e85058f25c88dc9619aa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>groups</element>
-            <position>17</position>
+            <element>users</element>
+            <position>18</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>25d6ffa0db13fb00780cf9771d961962</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>6c072504db74e85058f25c88dc9619aa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>users_groups_in_fields</element>
-            <position>18</position>
+            <position>19</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>a9d6ffa0db13fb00780cf9771d961962</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>e0072504db74e85058f25c88dc9619ab</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>19</position>
+            <position>20</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>21d6ffa0db13fb00780cf9771d961963</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>68072504db74e85058f25c88dc9619ab</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
-            <position>20</position>
+            <position>21</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>a5d6ffa0db13fb00780cf9771d961963</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>ec072504db74e85058f25c88dc9619ab</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>slack_channels</element>
-            <position>21</position>
+            <element>channels</element>
+            <position>22</position>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-08-13 11:26:47</sys_created_on>
-            <sys_id>2dd6ffa0db13fb00780cf9771d961963</sys_id>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>64072504db74e85058f25c88dc9619ac</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-08-13 11:26:47</sys_updated_on>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>process_script</element>
+            <position>23</position>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-11-25 17:37:55</sys_created_on>
+            <sys_id>e8072504db74e85058f25c88dc9619ac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_wihp_slack_slack_notifications" sys_domain="global" view="Default view">32b93e98dbbeff0058f25c88dc9619fc</sys_ui_section>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-11-25 17:37:55</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

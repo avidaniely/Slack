@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_parameters">
+    <sys_rest_message_fn_parameters action="INSERT_OR_UPDATE">
+        <name>blocks</name>
+        <rest_message_function display_value="chat.postMessage">32e1b9d1dbc8ac50780cf9771d9619e7</rest_message_function>
+        <sys_class_name>sys_rest_message_fn_parameters</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-10 14:07:13</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>04f62b8fdb1c201058f25c88dc9619e2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>blocks</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_rest_message_fn_parameters_04f62b8fdb1c201058f25c88dc9619e2</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-10 14:09:17</sys_updated_on>
+        <type>string</type>
+        <value>%5B%20%09%09%7B%20%09%09%09%22type%22%3A%20%22divider%22%20%09%09%7D%2C%20%09%09%7B%20%09%09%09%22type%22%3A%20%22section%22%2C%20%09%09%09%22text%22%3A%20%7B%20%09%09%09%09%22type%22%3A%20%22mrkdwn%22%2C%20%09%09%09%09%22text%22%3A%20%22*Kin%20Khao*%5Cn%3Astar%3A%3Astar%3A%3Astar%3A%3Astar%3A%201638%20reviews%5Cn%20The%20sticky%20rice%20also%20goes%20wonderfully%20with%20the%20caramelized%20pork%20belly%2C%20which%20is%20absolutely%20melt-in-your-mouth%20and%20so%20soft.%22%20%09%09%09%7D%2C%20%09%09%09%22accessory%22%3A%20%7B%20%09%09%09%09%22type%22%3A%20%22image%22%2C%20%09%09%09%09%22image_url%22%3A%20%22https%3A%2F%2Fs3-media2.fl.yelpcdn.com%2Fbphoto%2Fkorel-1YjNtFtJlMTaC26A%2Fo.jpg%22%2C%20%09%09%09%09%22alt_text%22%3A%20%22alt%20text%20for%20image%22%20%09%09%09%7D%20%09%09%7D%2C%20%09%09%7B%20%09%09%09%22type%22%3A%20%22divider%22%20%09%09%7D%2C%20%09%09%7B%20%09%09%09%22type%22%3A%20%22actions%22%2C%20%09%09%09%22elements%22%3A%20%5B%20%09%09%09%09%7B%20%09%09%09%09%09%22type%22%3A%20%22button%22%2C%20%09%09%09%09%09%22text%22%3A%20%7B%20%09%09%09%09%09%09%22type%22%3A%20%22plain_text%22%2C%20%09%09%09%09%09%09%22text%22%3A%20%22Unsuscribe%22%2C%20%09%09%09%09%09%09%22emoji%22%3A%20true%20%09%09%09%09%09%7D%2C%20%09%09%09%09%09%22value%22%3A%20%22click_me_123%22%2C%20%09%09%09%09%09%22action_id%22%3A%20%22actionId-0%22%20%09%09%09%09%7D%20%09%09%09%5D%20%09%09%7D%20%09%5D</value>
+    </sys_rest_message_fn_parameters>
+</record_update>

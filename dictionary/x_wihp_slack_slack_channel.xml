@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element label="Slack channel" max_length="40" name="x_wihp_slack_slack_channel" type="collection">
+        <element label="ID" max_length="40" name="id" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Is archived" max_length="40" name="is_archived" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Is channel" max_length="40" name="is_channel" type="boolean"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <index name="index">
+            <element name="id"/>
+        </index>
+    </element>
+</database>

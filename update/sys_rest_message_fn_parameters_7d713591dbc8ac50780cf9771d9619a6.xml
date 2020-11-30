@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_parameters">
+    <sys_rest_message_fn_parameters action="INSERT_OR_UPDATE">
+        <name>endpoint</name>
+        <rest_message_function display_value="Post message">c76a87bddbc2170058f25c88dc961962</rest_message_function>
+        <sys_class_name>sys_rest_message_fn_parameters</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-10-23 08:48:54</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>7d713591dbc8ac50780cf9771d9619a6</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>endpoint</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_rest_message_fn_parameters_7d713591dbc8ac50780cf9771d9619a6</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-09 12:14:23</sys_updated_on>
+        <type>string</type>
+        <value>https://hooks.slack.com/services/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</value>
+    </sys_rest_message_fn_parameters>
+</record_update>

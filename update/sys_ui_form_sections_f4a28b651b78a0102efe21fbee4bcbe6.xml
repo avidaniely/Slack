@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="f4a28b651b78a0102efe21fbee4bcbe7" sys_domain="global" table="" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_class_name>sys_ui_form_section</sys_class_name>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-11-30 16:09:08</sys_created_on>
+            <sys_customer_update>false</sys_customer_update>
+            <sys_domain>global</sys_domain>
+            <sys_id>f4a28b651b78a0102efe21fbee4bcbe7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>0</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+            <sys_policy/>
+            <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+            <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+            <sys_ui_form display_value="live_table_notification" name="live_table_notification" sys_domain="global" view="Default view">f4a28b651b78a0102efe21fbee4bcbe6</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="live_table_notification" sys_domain="global" view="Default view">513a45460a0007ab00adb1cd0f875bde</sys_ui_section>
+            <sys_update_name>sys_ui_form_sections_f4a28b651b78a0102efe21fbee4bcbe6</sys_update_name>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-11-30 16:09:08</sys_updated_on>
+        </sys_ui_form_section>
+    </sys_ui_form_sections>
+</record_update>

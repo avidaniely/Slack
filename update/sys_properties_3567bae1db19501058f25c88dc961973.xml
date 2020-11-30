@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>OAuth Access Token</description>
+        <ignore_cache>false</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_wihp_slack.slack_message.OAuth.Access.Token</name>
+        <read_roles/>
+        <suffix>slack_message.OAuth.Access.Token</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-06-09 15:40:16</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>3567bae1db19501058f25c88dc961973</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_wihp_slack.slack_message.OAuth.Access.Token</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_properties_3567bae1db19501058f25c88dc961973</sys_update_name>
+        <sys_updated_by>whgroup\dmurray</sys_updated_by>
+        <sys_updated_on>2020-09-30 14:39:15</sys_updated_on>
+        <type>string</type>
+        <value>xoxp-192155881697-1390122262518-1403891968740-a1b1cbe0ff6acc4d6b147e4d371fcf65</value>
+        <write_roles>admin</write_roles>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=3567bae1db19501058f25c88dc961973"/>
+</record_update>

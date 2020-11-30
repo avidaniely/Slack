@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_wihp_slack.slack_shortcut</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <name>slack_shortcut</name>
+        <script><![CDATA[var slack_shortcut = Class.create();
+slack_shortcut.prototype = {
+
+        initialize: function(payload) {
+            this.payloadObj = payload;
+            this.type = this.payloadObj.type;
+            this.callback_id = this.payloadObj.callback_id;
+            this.resposeURL = this.payloadObj.response_url;
+        },
+
+
+        block_actions: function() {
+
+            var userID = this._getUserBySlackID(this.payloadObj.user.id);
+            var actionID = this.payloadObj.actions[0].action_id;
+
+            var notificationID = actionID.split('.')[0];
+            var action = actionID.split('.')[1];
+            var recordID = actionID.split('.')[2];
+
+            if (action == 'Unsubscribe') {
+                var grXWSUM2USN = new GlideRecord('x_wihp_slack_unsubscribe_m2m_users_slack_notifications');
+                grXWSUM2USN.addQuery('slack_notifications',notificationID);
+                grXWSUM2USN.addQuery('user', userID);
+                grXWSUM2USN.query();
+                if (!grXWSUM2USN.hasNext()) {
+                    var grXWSUM2USN = new GlideRecord('x_wihp_slack_unsubscribe_m2m_users_slack_notifications');
+                    grXWSUM2USN.initialize();
+                    grXWSUM2USN.setValue('slack_notifications',notificationID);
+                    grXWSUM2USN.setValue('user', userID);
+                    var UnsubscribedID = grXWSUM2USN.insert();
+                }
+				else
+					return this._brodcastResponse(this.resposeURL, 'you already unsubscribed');
+				
+				if (UnsubscribedID)
+					return this._brodcastResponse(this.resposeURL, 'Unsubscribed successfully');
+				else
+					return this._brodcastResponse(this.resposeURL, "Something went wrong");	
+            }
+
+            
+
+        
+
+
+        var evaluator = new GlideScopedEvaluator();
+        evaluator.putVariable('result', null);
+
+        var grXWSSN = new GlideRecord('x_wihp_slack_slack_notifications');
+        if (grXWSSN.get(notificationID)) {
+            evaluator.putVariable('messageGR', grXWSSN);
+        }
+
+        var grSysUser = new GlideRecord('sys_user');
+        if (grSysUser.get(userID)) {
+            evaluator.putVariable('userGR', grSysUser);
+        }
+
+        var record = new GlideRecord(grXWSSN.table);
+        if (record.get(recordID)) {
+            evaluator.putVariable('sourceRecord', record);
+        }
+
+        if (action) {
+            evaluator.putVariable('action', action);
+        }
+			
+		evaluator.putVariable('response', this);
+
+        evaluator.evaluateScript(grXWSSN, 'process_script', null);
+        result = evaluator.getVariable('result');
+        return this._brodcastResponse(this.resposeURL, result);
+    },
+	
+
+    shortcut_action: function() {
+        var dialogJSON = this._getDialogJSON();
+        var triggerID = this.payloadObj.trigger_id;
+        var str = JSON.stringify(dialogJSON);
+        var dialog = encodeURIComponent(str);
+        var trigger = '&trigger_id=' + triggerID;
+        var token = gs.getProperty('x_wihp_slack.slack_message.Bot.User.OAuth.Access.Token');
+        var endpoint = 'https://slack.com/api/dialog.open?token=' + token + '&dialog=' + dialog + '&trigger_id=' + triggerID;
+        try {
+            var r = new sn_ws.RESTMessageV2();
+            r.setHttpMethod('post');
+            r.setEndpoint(endpoint);
+            r.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+            var res = r.execute();
+        } catch (ex) {
+            var exmessage = ex.message;
+            gs.info(exmessage, 'shortcut');
+        }
+        return res.getStatusCode();
+    },
+
+
+    message_action: function() {
+        var dialogJSON = this._getDialogJSON();
+        var triggerID = this.payloadObj.trigger_id;
+        var message = this.payloadObj.message.text;
+        var user = this.payloadObj.message.user;
+        dialogJSON.elements[3].value = message;
+        dialogJSON.elements[0].value = user;
+        var str = JSON.stringify(dialogJSON);
+        var dialog = encodeURIComponent(str);
+        var trigger = '&trigger_id=' + triggerID;
+        var token = gs.getProperty('x_wihp_slack.slack_message.Bot.User.OAuth.Access.Token');
+        var endpoint = 'https://slack.com/api/dialog.open?token=' + token + '&dialog=' + dialog + '&trigger_id=' + triggerID;
+        try {
+            var r = new sn_ws.RESTMessageV2();
+            r.setHttpMethod('post');
+            r.setEndpoint(endpoint);
+            r.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+            var res = r.execute();
+        } catch (ex) {
+            var exmessage = ex.message;
+            gs.info(exmessage, 'shortcut');
+        }
+        return res.getStatusCode();
+    },
+
+
+    incident_dialog_submission: function() {
+
+        var message = '';
+        var resposeURL = this.payloadObj.response_url;
+        var caller = this._getUserBySlackID(this.payloadObj.submission.caller); /////////
+        var short_desc = this.payloadObj.submission.short_desc;
+        var description = this.payloadObj.submission.desc;
+        var assignment_group = this.payloadObj.submission.type;
+        var assignee = this._getUserBySlackID(this.payloadObj.submission.assignee);
+
+        var grIncident = new GlideRecord('incident');
+        grIncident.initialize();
+        grIncident.setValue('short_description', short_desc);
+        grIncident.setValue('description', description);
+        grIncident.setValue('assignment_group', assignment_group);
+        grIncident.setValue('assigned_to', assignee);
+        grIncident.setValue('caller_id', caller);
+        grIncident.setValue('contact_type', 'Slack');
+        grIncident.insert();
+        if (grIncident)
+            message = "Incident <" + gs.getProperty('glide.servlet.uri') + grIncident.getLink() + "|" + grIncident.number + "> created";
+        else
+            message = "internal error";
+        return this._brodcastResponse(resposeURL, message);
+    },
+
+
+    _brodcastResponse: function(resposeURL, message) {
+        var responseJson = {
+            "response_type": "ephemeral",
+            "replace_original": false,
+            "text": ""
+        };
+        responseJson.text = message;
+        try {
+            var r = new sn_ws.RESTMessageV2();
+            r.setHttpMethod('post');
+            r.setEndpoint(resposeURL);
+            r.setRequestBody(JSON.stringify(responseJson));
+            r.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+            var res = r.execute();
+        } catch (ex) {
+            var exmessage = ex.message;
+        }
+        return res.getStatusCode();
+    },
+
+
+    _getUserBySlackID: function(SlackID) {
+        var grSysUser = new GlideRecord('sys_user');
+        grSysUser.addEncodedQuery("x_wihp_slack_slack_id!=NULL");
+        grSysUser.addQuery("x_wihp_slack_slack_id", SlackID);
+        grSysUser.query();
+        if (grSysUser.next())
+            return grSysUser.getUniqueValue();
+        return;
+    },
+
+
+    _getDialogJSON: function() {
+        return {
+            "callback_id": "incidentSN",
+            "title": "Raise An Incident",
+            "submit_label": "Submit",
+            "notify_on_cancel": true,
+            "state": "inc",
+            "elements": [{
+                    "label": "Caller",
+                    "name": "caller",
+                    "type": "select",
+                    "data_source": "users",
+                    "optional": false
+                },
+                {
+                    "label": "Incident Type",
+                    "optional": false,
+                    "type": "select",
+                    "name": "type",
+                    "value": "dfb7bdd389bfb440f576c1f707f4c38e",
+                    "options": [{
+                            "label": "Service Desk (Corporate)",
+                            "value": "dfb7bdd389bfb440f576c1f707f4c38e"
+                        },
+                        {
+                            "label": "Service Support (Enterprise)",
+                            "value": "508bfda40a0aa03a0141153ef996657e"
+                        },
+                        {
+                            "label": "Infrastructure & Cloud Tooling (WHC Support)",
+                            "value": "2c28e22d0f833e445600f55be1050e64"
+                        }
+                    ]
+                },
+
+                {
+                    "type": "text",
+                    "label": "Title",
+                    "name": "short_desc",
+                    "optional": false
+
+                }, {
+                    "type": "textarea",
+                    "label": "Description",
+                    "name": "desc"
+                },
+                {
+                    "label": "Assignee",
+                    "optional": true,
+                    "name": "assignee",
+                    "type": "select",
+                    "data_source": "users"
+                }
+            ]
+        };
+
+    },
+
+    type: 'slack_shortcut'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-10 11:48:28</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>abc38b0fdb58201058f25c88dc96192a</sys_id>
+        <sys_mod_count>57</sys_mod_count>
+        <sys_name>slack_shortcut</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_script_include_abc38b0fdb58201058f25c88dc96192a</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-30 13:06:23</sys_updated_on>
+    </sys_script_include>
+</record_update>

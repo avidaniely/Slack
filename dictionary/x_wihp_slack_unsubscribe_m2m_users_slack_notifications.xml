@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element label="Slack Unsubscribe M2m Users Slack Notifications" max_length="40" name="x_wihp_slack_unsubscribe_m2m_users_slack_notifications" type="collection">
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Slack notifications" max_length="32" name="slack_notifications" reference="x_wihp_slack_slack_notifications" type="reference"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="slack_notifications"/>
+        </index>
+        <index name="index2">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

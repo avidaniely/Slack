@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element label="Slack notification script" max_length="40" name="x_wihp_slack_slack_notification_script" type="collection">
+        <element display="true" label="Name" mandatory="true" max_length="40" name="name" type="string" unique="true"/>
+        <element attributes="edge_encryption_enabled=true" label="Script" max_length="8000" name="script" type="script"/>
+        <index name="index">
+            <element name="name"/>
+        </index>
+    </element>
+</database>

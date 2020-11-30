@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="INSERT_OR_UPDATE">
+        <category>general</category>
+        <client_script/>
+        <description/>
+        <direct>false</direct>
+        <endpoint>x_wihp_slack_select_slack_test_user.do</endpoint>
+        <html><![CDATA[<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">
+	
+  <g:ui_form>
+ 
+	<g:evaluate var="jvar_currentUser" expression="gs.getUserID()" />
+	<g:evaluate var="jvar_displayValue" expression="gs.getUserDisplayName()" />
+	<g:evaluate var="jvar_notificationtest" jelly="true" object="true">
+		  var obj ={};
+		var grXWSSN = new GlideRecord('x_wihp_slack_slack_notifications');
+        grXWSSN.get(RP.getParameterValue('sysparm_notification'));
+		obj.sys_id = grXWSSN.sys_id;
+		obj.message = grXWSSN.message;
+		obj.table = grXWSSN.table;	
+		obj
+	</g:evaluate>
+	  
+	  <input type="hidden"  name="notification" id="notification" value="${RP.getParameterValue('sysparm_notification')}" />
+	  <input type="hidden"  name="table" id="table" value="${jvar_notificationtest.table}" />
+	
+    <table id="dataTable" width="600px" border="0">
+      <tbody>
+        <tr  style=" border-collapse:separate; border-spacing:0 10px;">
+          <td>
+            Select user
+          </td>
+          <td>
+            <g:ui_reference  name="user" id="user" query="active=true^x_wihp_slack_slack_idISNOTEMPTY" table="sys_user"  value="${jvar_currentUser}" displayvalue="${jvar_displayValue}">  
+            </g:ui_reference>
+          </td>
+        </tr>
+		  <tr>
+          <td>
+            Select record
+          </td>
+          <td>
+            <g:ui_reference  name="record" id="record" table="${jvar_notificationtest.table}">  
+            </g:ui_reference>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <br></br>
+			  
+			   <g:dialog_buttons_ok_cancel ok = "return submitReview();"/>
+           
+			 
+			  
+			  
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </g:ui_form>
+</j:jelly>]]></html>
+        <name>select_slack_test_user</name>
+        <processing_script><![CDATA[var url = 'x_wihp_slack_slack_notifications.do?sys_id='+notification;
+response.sendRedirect(url);
+
+new x_wihp_slack.SlackMessage().testMessage (user,notification,record,table);
+
+
+
+
+// var grXWSSN = new GlideRecord('x_wihp_slack_slack_notifications');
+// grXWSSN.get(notification);
+// var grSysUser = new GlideRecord('sys_user');
+// grSysUser.get(user);
+
+// var notification = new x_wihp_slack.SlackMessage();
+// var 
+
+
+// //var text = notification.formatMessage(record,grXWSSN.sys_id);
+// //notification._postPrivateMessage(text,grSysUser.x_wihp_slack_slack_id,grXWSSN);
+]]></processing_script>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-17 10:17:04</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>aa357291db2c2c1058f25c88dc96191f</sys_id>
+        <sys_mod_count>89</sys_mod_count>
+        <sys_name>select_slack_test_user</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_ui_page_aa357291db2c2c1058f25c88dc96191f</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-19 09:46:36</sys_updated_on>
+    </sys_ui_page>
+</record_update>
