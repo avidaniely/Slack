@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element label="Slack notifications" max_length="40" name="x_wihp_slack_slack_notifications" type="collection">
+    <element label="Slack notifications" max_length="40" name="x_wihp_slack_slack_notifications" sizeclass="4" type="collection">
         <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
         <element attributes="edge_encryption_enabled=true,no_sort=true,slushbucket_ref_no_expand=true" label="Buttons" max_length="4000" name="buttons" reference="x_wihp_slack_buttons" type="glide_list"/>
         <element attributes="edge_encryption_enabled=true,no_sort=true,slushbucket_ref_no_expand=true" label="Channels" max_length="1024" name="channels" reference="x_wihp_slack_slack_channel" reference_qual="is_archived=false^is_channel=true^EQ" reference_qual_condition="is_archived=false^is_channel=true^EQ" type="glide_list"/>

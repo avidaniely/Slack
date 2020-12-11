@@ -3,26 +3,27 @@
         <choices/>
         <description>Bot User OAuth Access Token</description>
         <ignore_cache>false</ignore_cache>
-        <is_private>false</is_private>
+        <is_private>true</is_private>
         <name>x_wihp_slack.slack_message.Bot.User.OAuth.Access.Token</name>
-        <read_roles/>
+        <read_roles>admin</read_roles>
         <suffix>slack_message.Bot.User.OAuth.Access.Token</suffix>
         <sys_class_name>sys_properties</sys_class_name>
         <sys_created_by>whgroup\adaniely</sys_created_by>
         <sys_created_on>2020-06-09 15:36:34</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
         <sys_id>938672a1db19501058f25c88dc961975</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>12</sys_mod_count>
         <sys_name>x_wihp_slack.slack_message.Bot.User.OAuth.Access.Token</sys_name>
-        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy/>
         <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
-        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_properties_938672a1db19501058f25c88dc961975</sys_update_name>
-        <sys_updated_by>whgroup\dmurray</sys_updated_by>
-        <sys_updated_on>2020-09-30 14:38:47</sys_updated_on>
-        <type>string</type>
-        <value>xoxb-192155881697-1394611187909-vF4dLZLueWpLcChgGuT2b5xP</value>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-10 17:46:56</sys_updated_on>
+        <type>password2</type>
+        <value>{{gpaes}}is2NzQ7bMY//88wM3LI8SmgsOqIU/jBJNioacnqwU0QoIar4MBy7AgU3N2MLrKh8JGGIFyEl1nTa&#13;
+c3b6qtE2SQ==</value>
         <write_roles>admin</write_roles>
     </sys_properties>
     <sys_translated_text action="delete_multiple" query="documentkey=938672a1db19501058f25c88dc961975"/>

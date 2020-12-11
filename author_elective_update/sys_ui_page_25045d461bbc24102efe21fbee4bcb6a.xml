@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="DELETE">
+        <category>general</category>
+        <client_script/>
+        <description/>
+        <direct>false</direct>
+        <endpoint>x_wihp_slack_Selecttables.do</endpoint>
+        <html><![CDATA[<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">
+
+</j:jelly>]]></html>
+        <name>Selecttables</name>
+        <processing_script/>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-12-01 21:22:57</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>25045d461bbc24102efe21fbee4bcb6a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Selecttables</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_ui_page_25045d461bbc24102efe21fbee4bcb6a</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-01 21:23:07</sys_updated_on>
+    </sys_ui_page>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</application>
+        <comments/>
+        <file_path/>
+        <instance_id>ea2e93d70a0aa03a009a2a3ce5e2c441</instance_id>
+        <instance_name>williamhilldev</instance_name>
+        <name>sys_ui_page_25045d461bbc24102efe21fbee4bcb6a</name>
+        <order/>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ui_page"&gt;&lt;sys_ui_page action="INSERT_OR_UPDATE"&gt;&lt;category&gt;general&lt;/category&gt;&lt;client_script/&gt;&lt;description/&gt;&lt;direct&gt;false&lt;/direct&gt;&lt;endpoint&gt;x_wihp_slack_Selecttables.do&lt;/endpoint&gt;&lt;html&gt;&lt;![CDATA[&lt;?xml version="1.0" encoding="utf-8" ?&gt;
+&lt;j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null"&gt;
+
+&lt;/j:jelly&gt;]]&gt;&lt;/html&gt;&lt;name&gt;Selecttables&lt;/name&gt;&lt;processing_script/&gt;&lt;sys_class_name&gt;sys_ui_page&lt;/sys_class_name&gt;&lt;sys_created_by&gt;whgroup\adaniely&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-12-01 21:22:57&lt;/sys_created_on&gt;&lt;sys_customer_update&gt;false&lt;/sys_customer_update&gt;&lt;sys_id&gt;25045d461bbc24102efe21fbee4bcb6a&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Selecttables&lt;/sys_name&gt;&lt;sys_package display_value="Slack" source="x_wihp_slack"&gt;5c338f75dbc2170058f25c88dc961986&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_replace_on_upgrade&gt;false&lt;/sys_replace_on_upgrade&gt;&lt;sys_scope display_value="Slack"&gt;5c338f75dbc2170058f25c88dc961986&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_page_25045d461bbc24102efe21fbee4bcb6a&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;whgroup\adaniely&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-12-01 21:23:07&lt;/sys_updated_on&gt;&lt;/sys_ui_page&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-938454953</payload_hash>
+        <record_name>Selecttables</record_name>
+        <reverted_from/>
+        <source>e6a2072d1b38a0102efe21fbee4bcbda</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-12-01 21:23:07</sys_created_on>
+        <sys_id>4a14dd461bbc24102efe21fbee4bcba4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>176203009020000001</sys_recorded_at>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-01 21:23:07</sys_updated_on>
+        <type>UI Page</type>
+        <update_guid>8e14dd4686bc241031b13f80741a1da3</update_guid>
+        <update_guid_history>8e14dd4686bc241031b13f80741a1da3:-938454953,b7049d46afbc2410098d0146ff82fc39:2058465023</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-12-02 14:05:58</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_db_object display_value="" name="sys_ui_page">sys_ui_page</sys_db_object>
+        <sys_id>5eaa4368fc91454aa2115fc255060731</sys_id>
+        <sys_metadata>25045d461bbc24102efe21fbee4bcb6a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Selecttables</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope_delete display_value="">0584871c1e8e4bd0805876432c40c210</sys_scope_delete>
+        <sys_update_name>sys_ui_page_25045d461bbc24102efe21fbee4bcb6a</sys_update_name>
+        <sys_update_version display_value="sys_ui_page_25045d461bbc24102efe21fbee4bcb6a">4a14dd461bbc24102efe21fbee4bcba4</sys_update_version>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-02 14:05:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

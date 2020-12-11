@@ -7,7 +7,7 @@
         <hint/>
         <name>slack_integration</name>
         <order>100</order>
-        <roles>admin</roles>
+        <roles>slack_notification_creator</roles>
         <sys_app_file/>
         <sys_class_name>sys_app_application</sys_class_name>
         <sys_created_by>whgroup\adaniely</sys_created_by>
@@ -15,16 +15,16 @@
         <sys_customer_update>false</sys_customer_update>
         <sys_domain>global</sys_domain>
         <sys_id>c7a58b79dbc2170058f25c88dc9619e4</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name>Slack integration</sys_name>
         <sys_overrides/>
-        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy/>
         <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
-        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_app_application_c7a58b79dbc2170058f25c88dc9619e4</sys_update_name>
-        <sys_updated_by>whgroup\dmurray</sys_updated_by>
-        <sys_updated_on>2020-01-22 11:52:28</sys_updated_on>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-02 14:07:25</sys_updated_on>
         <title>Slack integration</title>
         <view_name/>
     </sys_app_application>

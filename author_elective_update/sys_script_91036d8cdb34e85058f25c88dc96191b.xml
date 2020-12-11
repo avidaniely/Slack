@@ -61,7 +61,7 @@
     </sys_script>
     <sys_update_version action="INSERT_OR_UPDATE">
         <action>DELETE</action>
-        <application display_value="Slack">5c338f75dbc2170058f25c88dc961986</application>
+        <application display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</application>
         <comments/>
         <file_path/>
         <instance_id>ea2e93d70a0aa03a009a2a3ce5e2c441</instance_id>
@@ -103,11 +103,11 @@
         <sys_metadata>91036d8cdb34e85058f25c88dc96191b</sys_metadata>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Prevent Unsuscribe button</sys_name>
-        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_parent display_value="Buttons">84e1590edb24205058f25c88dc9619a5</sys_parent>
         <sys_policy/>
         <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
-        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_scope_delete display_value="">0584871c1e8e4bd0805876432c40c210</sys_scope_delete>
         <sys_update_name>sys_script_91036d8cdb34e85058f25c88dc96191b</sys_update_name>
         <sys_update_version display_value="sys_script_91036d8cdb34e85058f25c88dc96191b">3b6629c0db74e85058f25c88dc961945</sys_update_version>

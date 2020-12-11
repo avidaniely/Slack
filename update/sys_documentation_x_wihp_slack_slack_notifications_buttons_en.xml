@@ -15,10 +15,10 @@
             <sys_id>7a055dc2db64205058f25c88dc9619a9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_wihp_slack_slack_notifications</sys_name>
-            <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+            <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
             <sys_policy/>
             <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
-            <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+            <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
             <sys_update_name>sys_documentation_x_wihp_slack_slack_notifications_buttons_en</sys_update_name>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
             <sys_updated_on>2020-11-19 11:11:34</sys_updated_on>

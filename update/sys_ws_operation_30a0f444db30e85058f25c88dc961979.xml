@@ -9,9 +9,8 @@
         <name>event</name>
         <operation_script><![CDATA[(function process( /*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
   
-	
-	
-	var event = request.body.data.event.type;
+	if (request.body.data.event)
+		var event = request.body.data.event.type;
 
 
     if (event == 'channel_created'||event == 'channel_rename') {
@@ -41,15 +40,6 @@
 
 	}
 
-
-
-
-
-
-
-
-
-
     var obj = {};
     obj.challenge = request.body.data.challenge.toString();
     response.setBody(obj);
@@ -57,7 +47,7 @@
 
 
 
-    gs.info(request.body.data.token);
+    
 
 })(request, response);]]></operation_script>
         <operation_uri>/api/x_wihp_slack/slack_dialog/event</operation_uri>
@@ -74,15 +64,15 @@
         <sys_created_on>2020-11-25 13:41:04</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
         <sys_id>30a0f444db30e85058f25c88dc961979</sys_id>
-        <sys_mod_count>27</sys_mod_count>
+        <sys_mod_count>28</sys_mod_count>
         <sys_name>event</sys_name>
-        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy/>
         <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
-        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_ws_operation_30a0f444db30e85058f25c88dc961979</sys_update_name>
         <sys_updated_by>whgroup\adaniely</sys_updated_by>
-        <sys_updated_on>2020-11-26 12:15:03</sys_updated_on>
+        <sys_updated_on>2020-11-30 17:28:28</sys_updated_on>
         <web_service_definition display_value="Slack dialog">27c17f32db542410780cf9771d961949</web_service_definition>
         <web_service_version/>
     </sys_ws_operation>

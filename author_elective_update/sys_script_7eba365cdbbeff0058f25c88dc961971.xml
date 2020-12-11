@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_script action="DELETE">
+<abort_action>false</abort_action>
+<access>package_private</access>
+<action_delete>false</action_delete>
+<action_insert>true</action_insert>
+<action_label/>
+<action_name/>
+<action_query>false</action_query>
+<action_run_at>server</action_run_at>
+<action_update>true</action_update>
+<active>true</active>
+<add_message>false</add_message>
+<advanced>true</advanced>
+<application/>
+<change_fields>false</change_fields>
+<client_callable>false</client_callable>
+<collection>task</collection>
+<condition/>
+<description/>
+<execute_function>false</execute_function>
+<filter_condition table="task"/>
+<is_rest>false</is_rest>
+<message><![CDATA[<p>test333</p>]]></message>
+<name>Slack check condition</name>
+<onclick/>
+<order>100</order>
+<priority>100</priority>
+<read_access_action>false</read_access_action>
+<rest_method display_value=""/>
+<rest_method_text/>
+<rest_service display_value=""/>
+<rest_service_text/>
+<rest_variables/>
+<role_conditions/>
+<script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+		
+	new SlackMessage().checkCondition(current);
+
+})(current, previous);]]></script>
+<sys_class_name>sys_script</sys_class_name>
+<sys_created_by>whgroup\adaniely</sys_created_by>
+<sys_created_on>2019-07-18 15:55:07</sys_created_on>
+<sys_customer_update>false</sys_customer_update>
+<sys_domain>global</sys_domain>
+<sys_id>7eba365cdbbeff0058f25c88dc961971</sys_id>
+<sys_mod_count>41</sys_mod_count>
+<sys_name>Slack check condition</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="WH Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+<sys_policy/>
+<sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+<sys_scope display_value="WH Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+<sys_update_name>sys_script_7eba365cdbbeff0058f25c88dc961971</sys_update_name>
+<sys_updated_by>whgroup\dmurray</sys_updated_by>
+<sys_updated_on>2020-02-11 16:13:32</sys_updated_on>
+<template/>
+<when>after</when>
+</sys_script>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</application>
+        <comments/>
+        <file_path/>
+        <instance_id>ea2e93d70a0aa03a009a2a3ce5e2c441</instance_id>
+        <instance_name>williamhilldev</instance_name>
+        <name>sys_script_7eba365cdbbeff0058f25c88dc961971</name>
+        <order/>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;
+&lt;abort_action&gt;false&lt;/abort_action&gt;
+&lt;access&gt;package_private&lt;/access&gt;
+&lt;action_delete&gt;false&lt;/action_delete&gt;
+&lt;action_insert&gt;true&lt;/action_insert&gt;
+&lt;action_label/&gt;
+&lt;action_name/&gt;
+&lt;action_query&gt;false&lt;/action_query&gt;
+&lt;action_run_at&gt;server&lt;/action_run_at&gt;
+&lt;action_update&gt;true&lt;/action_update&gt;
+&lt;active&gt;true&lt;/active&gt;
+&lt;add_message&gt;false&lt;/add_message&gt;
+&lt;advanced&gt;true&lt;/advanced&gt;
+&lt;application/&gt;
+&lt;change_fields&gt;false&lt;/change_fields&gt;
+&lt;client_callable&gt;false&lt;/client_callable&gt;
+&lt;collection&gt;task&lt;/collection&gt;
+&lt;condition/&gt;
+&lt;description/&gt;
+&lt;execute_function&gt;false&lt;/execute_function&gt;
+&lt;filter_condition table="task"/&gt;
+&lt;is_rest&gt;false&lt;/is_rest&gt;
+&lt;message&gt;&lt;![CDATA[&lt;p&gt;test333&lt;/p&gt;]]&gt;&lt;/message&gt;
+&lt;name&gt;Slack check condition&lt;/name&gt;
+&lt;onclick/&gt;
+&lt;order&gt;100&lt;/order&gt;
+&lt;priority&gt;100&lt;/priority&gt;
+&lt;read_access_action&gt;false&lt;/read_access_action&gt;
+&lt;rest_method display_value=""/&gt;
+&lt;rest_method_text/&gt;
+&lt;rest_service display_value=""/&gt;
+&lt;rest_service_text/&gt;
+&lt;rest_variables/&gt;
+&lt;role_conditions/&gt;
+&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+		
+	new SlackMessage().checkCondition(current);
+
+})(current, previous);]]&gt;&lt;/script&gt;
+&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;
+&lt;sys_created_by&gt;whgroup\adaniely&lt;/sys_created_by&gt;
+&lt;sys_created_on&gt;2019-07-18 15:55:07&lt;/sys_created_on&gt;
+&lt;sys_customer_update&gt;false&lt;/sys_customer_update&gt;
+&lt;sys_domain&gt;global&lt;/sys_domain&gt;
+&lt;sys_id&gt;7eba365cdbbeff0058f25c88dc961971&lt;/sys_id&gt;
+&lt;sys_mod_count&gt;41&lt;/sys_mod_count&gt;
+&lt;sys_name&gt;Slack check condition&lt;/sys_name&gt;
+&lt;sys_overrides display_value=""/&gt;
+&lt;sys_package display_value="WH Slack" source="x_wihp_slack"&gt;5c338f75dbc2170058f25c88dc961986&lt;/sys_package&gt;
+&lt;sys_policy/&gt;
+&lt;sys_replace_on_upgrade&gt;false&lt;/sys_replace_on_upgrade&gt;
+&lt;sys_scope display_value="WH Slack"&gt;5c338f75dbc2170058f25c88dc961986&lt;/sys_scope&gt;
+&lt;sys_update_name&gt;sys_script_7eba365cdbbeff0058f25c88dc961971&lt;/sys_update_name&gt;
+&lt;sys_updated_by&gt;whgroup\dmurray&lt;/sys_updated_by&gt;
+&lt;sys_updated_on&gt;2020-02-11 16:13:32&lt;/sys_updated_on&gt;
+&lt;template/&gt;
+&lt;when&gt;after&lt;/when&gt;
+&lt;/sys_script&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1897984429</payload_hash>
+        <record_name>Slack check condition</record_name>
+        <reverted_from/>
+        <source>ea28347f0a0aa03a0104c45d30be8079</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-12-02 13:33:38</sys_created_on>
+        <sys_id>f63278921bb0a4102efe21fbee4bcb97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17623a893250000001</sys_recorded_at>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-02 13:33:38</sys_updated_on>
+        <type>Business Rule</type>
+        <update_guid>3e327892d5b0a41020465c680b656496</update_guid>
+        <update_guid_history>3e327892d5b0a41020465c680b656496:1897984429,721274921ab0a410419abfa8e7df96b2:-743848047,cbe1fc52a5b0a4107c06729a3b1613f0:1897984429,62c1bc52c6b0a41022c67d99c88f34d5:-1902977225,4e41b0527eb0a4101639f892b749aa86:1897984429,4e6c2c5ab970a410f598d32615437527:157440627,4d8eb46b7998a010d84cfd8c8c8487f6:-2018655010,58a28b658e78a0109e3ecd3c3b817717:0,ba62cb25fe78a010fe2af926b33ff162:69016554,4d8eb46b7998a010d84cfd8c8c8487f6:-2018655010,83b10fa1b559501072e662cc9b1fcdfd:594442251,b0d94edb617accd0e48d8ac94070e403:1226172461,a4550293643accd08d1d6193e1a4c940:243922786,db254e53443accd0399668465cb75d53:1755803633,9b254e539d3accd06231365a5e72dd4f:762984740</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-12-02 13:35:56</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
+        <sys_id>4d9a9fba4ec3442c9e57c7f43de48cb9</sys_id>
+        <sys_metadata>7eba365cdbbeff0058f25c88dc961971</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Slack check condition</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_parent display_value="Task">ea2413a40a0aa03a0192452e9e1bbb0b</sys_parent>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope_delete display_value="">0584871c1e8e4bd0805876432c40c210</sys_scope_delete>
+        <sys_update_name>sys_script_7eba365cdbbeff0058f25c88dc961971</sys_update_name>
+        <sys_update_version display_value="sys_script_7eba365cdbbeff0058f25c88dc961971">f63278921bb0a4102efe21fbee4bcb97</sys_update_version>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-02 13:35:56</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

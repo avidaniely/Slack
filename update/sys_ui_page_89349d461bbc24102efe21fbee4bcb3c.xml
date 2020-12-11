@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="INSERT_OR_UPDATE">
+        <category>general</category>
+        <client_script><![CDATA[var tables= getExistingTables();
+var input = document.getElementById("selcted");
+input.value='initialize';
+
+
+function addTable() {
+	jQuery('#table option:selected').each(function () {
+		jQuery('#selected_table').append(jQuery('<option>', { value : jQuery(this).val() }).text(jQuery(this).text()));
+		jQuery('#table option:selected').remove();
+	});
+	var selected_table = gel('selected_table');
+	setInputField (selected_table);
+	
+}
+
+
+function removeTable() {
+	jQuery('#selected_table option:selected').each(function () {
+		jQuery('#selected_table option:selected').remove();
+		jQuery('#table').append(jQuery('<option>', { value : jQuery(this).val() }).text(jQuery(this).text()));	
+	});
+	var selected_table = gel('selected_table');
+	setInputField (selected_table);
+	
+	
+	
+}
+
+function setInputField (selected_table){
+	
+	
+	var arr=[];
+	var input = document.getElementById("selcted");
+	input.value='';
+	for (var i=0; i< selected_table.length; i++) {
+		arr.push(selected_table[i].value);
+	}
+	
+	input.value= arr.join();
+
+ 
+	
+	
+	
+	
+	
+}
+
+
+
+function getExistingTables(){
+		
+	var grSysScript = new GlideRecord('sys_script');
+	grSysScript.addQuery("name","Slack check condition");
+	grSysScript.orderBy('collection');
+	grSysScript.query();
+	while (grSysScript.next()) {	
+		jQuery("#table option[value='"+grSysScript.collection+"']").remove();
+		jQuery('#selected_table').append(jQuery('<option>', {
+            value: grSysScript.collection
+        }).text(getTableLable(grSysScript.collection)));
+	}
+}
+
+
+function getTableLable(tableName){
+	
+	var grSDO = new GlideRecord('sys_db_object');
+	grSDO.addQuery("name",tableName);
+	grSDO.orderBy('label');
+	grSDO.query();
+	if (grSDO.next()) {
+		return grSDO.getValue('label');	
+	}
+}
+
+
+function populateTableList() {
+	
+	
+
+    var grSDO = new GlideRecord('sys_db_object');
+	
+ //   grSDO.addQuery('sys_update_name', '!=', '')
+	grSDO.orderBy('label')
+    grSDO.query();
+    while (grSDO.next()) {
+        jQuery('#table').append(jQuery('<option>', {
+            value: grSDO.name
+        }).text(grSDO.label));
+    }
+}
+]]></client_script>
+        <description/>
+        <direct>false</direct>
+        <endpoint>x_wihp_slack_select table.do</endpoint>
+        <html><![CDATA[<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">
+	
+	<g:ui_form>
+		
+		<input type="hidden" id="selcted" name="selcted" readonly='readonly' />
+	
+		<table>
+		<tr class='header'>
+			<td class='column_head' colspan='3'>
+				<span class='slushselect'>Select one or more Tables</span>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<select id='table' name='table' multiple='multiple' size='15' readonly='readonly' ondblclick='addTable();' style="border: 1px solid #ededed; border-width: 0px 0px 1px 1px;">
+					<g2:table_options all="true"/>
+				</select>
+			</td>
+			<td align='center' width='40'>				
+				<img src='/images/arrow_rt.gif' onclick='addTable();' /><br />
+				<img src='/images/arrow_lt.gif' onclick='removeTable();' />
+			</td>
+			<td valign='top' rowspan='4'>
+				<select id="selected_table" name="selected_table" multiple='multiple' size='15' readonly='readonly' ondblclick='removeTable();' style="border: 1px solid #ededed; border-width: 0px 0px 1px 1px; width:300px">
+				</select>
+			</td>
+		</tr>
+	</table>
+	
+
+				<br></br>
+			   <g:dialog_buttons_ok_cancel ok = "return submitReview();"/>
+		
+	</g:ui_form>
+			
+	
+	
+
+</j:jelly>]]></html>
+        <name>select table</name>
+        <processing_script><![CDATA[if (selcted != 'initialize') {
+	
+	var tableArr = selcted.split(",");
+
+    for (var i = 0; i < tableArr.length; i++) {
+
+        var grSysScript = new GlideRecord('sys_script');
+        grSysScript.addQuery("name", "Slack check condition");
+        grSysScript.addQuery("collection", tableArr[i]);
+        grSysScript.query();
+        if (!grSysScript.hasNext()&&tableArr[i]!='')
+            BuildScript(tableArr[i]);
+    }
+
+
+    var grSysScript = new GlideRecord('sys_script');
+    grSysScript.addEncodedQuery("name=Slack check condition");
+    grSysScript.query();
+    while (grSysScript.next()) {
+        if (!selcted.includes(grSysScript.collection))
+            grSysScript.deleteRecord();
+
+    }
+
+
+}
+
+
+
+function BuildScript(table) {
+
+
+    var grSysScript = new GlideRecord('sys_script');
+    grSysScript.initialize();
+    grSysScript.setValue('name', 'Slack check condition');
+    grSysScript.setValue('collection', table);
+    grSysScript.setValue('when', 'after');
+    grSysScript.setValue('action_insert', true);
+    grSysScript.setValue('action_update', true);
+    grSysScript.setValue('script', "(function executeRule(current, previous /*null when async*/) {\n    new x_wihp_slack.SlackMessage().checkCondition(current);\n})(current, previous);");
+    grSysScript.insert();
+
+
+}
+
+
+
+
+
+// var grSysScript = new GlideRecord('sys_script');
+// grSysScript.addEncodedQuery("name=Slack check condition");
+// grSysScript.query();
+// while (grSysScript.next()) {
+// 	if(!selcted.includes(grSysScript.collection))
+// 		gs.info(grSysScript.collection);
+
+// }
+
+
+// for (var i=0; i< myArray.length; i++) {
+//  //myArray[i];
+
+// }]]></processing_script>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-12-01 21:23:46</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>89349d461bbc24102efe21fbee4bcb3c</sys_id>
+        <sys_mod_count>110</sys_mod_count>
+        <sys_name>select table</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy>protected</sys_policy>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>sys_ui_page_89349d461bbc24102efe21fbee4bcb3c</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-02 13:39:54</sys_updated_on>
+    </sys_ui_page>
+</record_update>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element label="Buttons" max_length="40" name="x_wihp_slack_buttons" type="collection">
+    <element label="Buttons" max_length="40" name="x_wihp_slack_buttons" sizeclass="7" type="collection">
         <element choice="1" label="Style" max_length="40" name="style" type="string">
             <choice>
                 <element inactive_on_update="false" label="danger" value="danger"/>
@@ -7,7 +7,6 @@
             </choice>
         </element>
         <element display="true" label="Text" mandatory="true" max_length="40" name="text" type="string"/>
-        <element attributes="edge_encryption_enabled=true" label="URL" max_length="1024" name="url" type="url"/>
         <element attributes="edge_encryption_enabled=true" label="Value" mandatory="true" max_length="40" name="value" type="string"/>
     </element>
 </database>

@@ -10,47 +10,49 @@
         <script><![CDATA[var slack_shortcut = Class.create();
 slack_shortcut.prototype = {
 
-        initialize: function(payload) {
-            this.payloadObj = payload;
-            this.type = this.payloadObj.type;
-            this.callback_id = this.payloadObj.callback_id;
-            this.resposeURL = this.payloadObj.response_url;
-        },
+    initialize: function(payload) {
+        this.payloadObj = payload;
+        this.type = this.payloadObj.type;
+        this.callback_id = this.payloadObj.callback_id;
+        this.resposeURL = this.payloadObj.response_url;
+    },
 
 
-        block_actions: function() {
+    block_actions: function() {
 
-            var userID = this._getUserBySlackID(this.payloadObj.user.id);
-            var actionID = this.payloadObj.actions[0].action_id;
+        var userID = this._getUserBySlackID(this.payloadObj.user.id);
+        var actionID = this.payloadObj.actions[0].action_id;
 
-            var notificationID = actionID.split('.')[0];
-            var action = actionID.split('.')[1];
-            var recordID = actionID.split('.')[2];
-
-            if (action == 'Unsubscribe') {
+        var notificationID = actionID.split('.')[0];
+        var action = actionID.split('.')[1];
+        var recordID = actionID.split('.')[2];
+		
+		gs.info(actionID);
+		
+	
+        if (action == 'Unsubscribe') {
+            var grXWSUM2USN = new GlideRecord('x_wihp_slack_unsubscribe_m2m_users_slack_notifications');
+            grXWSUM2USN.addQuery('slack_notifications', notificationID);
+            grXWSUM2USN.addQuery('user', userID);
+            grXWSUM2USN.query();
+            if (!grXWSUM2USN.hasNext()) {
                 var grXWSUM2USN = new GlideRecord('x_wihp_slack_unsubscribe_m2m_users_slack_notifications');
-                grXWSUM2USN.addQuery('slack_notifications',notificationID);
-                grXWSUM2USN.addQuery('user', userID);
-                grXWSUM2USN.query();
-                if (!grXWSUM2USN.hasNext()) {
-                    var grXWSUM2USN = new GlideRecord('x_wihp_slack_unsubscribe_m2m_users_slack_notifications');
-                    grXWSUM2USN.initialize();
-                    grXWSUM2USN.setValue('slack_notifications',notificationID);
-                    grXWSUM2USN.setValue('user', userID);
-                    var UnsubscribedID = grXWSUM2USN.insert();
-                }
-				else
-					return this._brodcastResponse(this.resposeURL, 'you already unsubscribed');
-				
-				if (UnsubscribedID)
-					return this._brodcastResponse(this.resposeURL, 'Unsubscribed successfully');
-				else
-					return this._brodcastResponse(this.resposeURL, "Something went wrong");	
-            }
+                grXWSUM2USN.initialize();
+                grXWSUM2USN.setValue('slack_notifications', notificationID);
+                grXWSUM2USN.setValue('user', userID);
+                var UnsubscribedID = grXWSUM2USN.insert();
+            } else
+                return this.brodcastResponse('you already unsubscribed');
 
-            
+            if (UnsubscribedID)
+                return this.brodcastResponse('Unsubscribed successfully');
+            else
+                return this.brodcastResponse("Something went wrong");
+        }
 
-        
+
+
+
 
 
         var evaluator = new GlideScopedEvaluator();
@@ -74,14 +76,15 @@ slack_shortcut.prototype = {
         if (action) {
             evaluator.putVariable('action', action);
         }
-			
-		evaluator.putVariable('response', this);
+
+        evaluator.putVariable('response', this);
 
         evaluator.evaluateScript(grXWSSN, 'process_script', null);
         result = evaluator.getVariable('result');
-        return this._brodcastResponse(this.resposeURL, result);
+		
+        return this.brodcastResponse(result);
     },
-	
+
 
     shortcut_action: function() {
         var dialogJSON = this._getDialogJSON();
@@ -154,11 +157,11 @@ slack_shortcut.prototype = {
             message = "Incident <" + gs.getProperty('glide.servlet.uri') + grIncident.getLink() + "|" + grIncident.number + "> created";
         else
             message = "internal error";
-        return this._brodcastResponse(resposeURL, message);
+        return this.brodcastResponse(message);
     },
 
 
-    _brodcastResponse: function(resposeURL, message) {
+    brodcastResponse: function(message) {
         var responseJson = {
             "response_type": "ephemeral",
             "replace_original": false,
@@ -168,7 +171,7 @@ slack_shortcut.prototype = {
         try {
             var r = new sn_ws.RESTMessageV2();
             r.setHttpMethod('post');
-            r.setEndpoint(resposeURL);
+            r.setEndpoint(this.resposeURL);
             r.setRequestBody(JSON.stringify(responseJson));
             r.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
             var res = r.execute();
@@ -255,14 +258,14 @@ slack_shortcut.prototype = {
         <sys_created_on>2020-11-10 11:48:28</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
         <sys_id>abc38b0fdb58201058f25c88dc96192a</sys_id>
-        <sys_mod_count>57</sys_mod_count>
+        <sys_mod_count>64</sys_mod_count>
         <sys_name>slack_shortcut</sys_name>
-        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy>read</sys_policy>
         <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
-        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_script_include_abc38b0fdb58201058f25c88dc96192a</sys_update_name>
         <sys_updated_by>whgroup\adaniely</sys_updated_by>
-        <sys_updated_on>2020-11-30 13:06:23</sys_updated_on>
+        <sys_updated_on>2020-12-03 16:58:43</sys_updated_on>
     </sys_script_include>
 </record_update>
