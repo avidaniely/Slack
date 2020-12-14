@@ -49,8 +49,8 @@
         <sys_created_by>whgroup\adaniely</sys_created_by>
         <sys_created_on>2020-11-20 15:48:27</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
-        <sys_id>dc0e9b12dbe4a05058f25c88dc961929</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_id>47128a8e1b85e8102efe21fbee4bcb8e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Message formatting</sys_name>
         <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy/>
@@ -58,7 +58,7 @@
         <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_dictionary_x_wihp_slack_slack_notifications_message_formatting</sys_update_name>
         <sys_updated_by>whgroup\adaniely</sys_updated_by>
-        <sys_updated_on>2020-11-20 15:49:35</sys_updated_on>
+        <sys_updated_on>2020-12-14 11:14:05</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

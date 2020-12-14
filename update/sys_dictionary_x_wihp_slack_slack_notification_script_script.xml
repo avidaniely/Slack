@@ -3,7 +3,7 @@
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>edge_encryption_enabled=true</attributes>
+        <attributes/>
         <audit>false</audit>
         <calculation>(function calculatedFieldValue(current) {
 
@@ -52,9 +52,9 @@
         <staged>false</staged>
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>whgroup\adaniely</sys_created_by>
-        <sys_created_on>2020-11-20 12:29:06</sys_created_on>
+        <sys_created_on>2020-12-14 10:41:56</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
-        <sys_id>3640f65edba0a05058f25c88dc961947</sys_id>
+        <sys_id>34edbd861b85e8102efe21fbee4bcbc7</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Script</sys_name>
         <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
@@ -63,7 +63,7 @@
         <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_dictionary_x_wihp_slack_slack_notification_script_script</sys_update_name>
         <sys_updated_by>whgroup\adaniely</sys_updated_by>
-        <sys_updated_on>2020-11-20 12:29:06</sys_updated_on>
+        <sys_updated_on>2020-12-14 10:41:56</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_wihp_slack_slack_notifications">
+    <x_wihp_slack_slack_notifications action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <buttons/>
+        <channels/>
+        <filter_condition table="change_task">u_change_task_stateIN10,30^u_change_environment.u_planned_end_date&lt;javascript:gs.beginningOfCurrentMinute()^change_request.u_change_stateNOT IN10,Peer Review,30,50^EQ<item display_value="10,30" endquery="false" field="u_change_task_state" goto="false" newquery="false" operator="IN" or="false" value="10,30"/>
+            <item endquery="false" field="u_change_environment.u_planned_end_date" goto="false" newquery="false" operator="&lt;" or="false" value="javascript:gs.beginningOfCurrentMinute()"/>
+            <item display_value="10,Peer Review,30,50" endquery="false" field="change_request.u_change_state" goto="false" newquery="false" operator="NOT IN" or="false" value="10,Peer Review,30,50"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <groups/>
+        <include_unsubscribed>true</include_unsubscribed>
+        <inserted>false</inserted>
+        <message><![CDATA[*The below task should now be complete. 
+
+Please close your task down ASAP or contact #Change_management via Slack or email ChangeMangement@Williamhill.co.uk to reschedule* 
+
+Title: ${short_description}
+Assigned to: ${assigned_to}
+Scheduled Start Date: ${u_change_environment.u_planned_start_date}
+Scheduled End Date: ${u_change_environment.u_planned_end_date}
+
+Thank you 
+
+Change Management
+
+
+]]></message>
+        <message_formatting>https://api.slack.com/reference/surfaces/formatting</message_formatting>
+        <name>Change - Expired tasks </name>
+        <process_script><![CDATA[//*GlideRecord of the triggerd record* sourceRecord,
+ //*GlideRecord of messaging_inbound* messageGR, 
+//*GlideRecord of user* userGR, 
+//*GlideRecord of action* action]]></process_script>
+        <requested_by display_value="Stuart Macdonald">1afce9b10ffb16001e963e7ce1050ef7</requested_by>
+        <slack_channels>#change_management</slack_channels>
+        <subject/>
+        <sys_class_name>x_wihp_slack_slack_notifications</sys_class_name>
+        <sys_created_by>whgroup\smacdonald</sys_created_by>
+        <sys_created_on>2019-11-20 10:12:52</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>79681524db19c81060d35bd05b96199b</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>Change - Expired tasks</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>x_wihp_slack_slack_notifications_79681524db19c81060d35bd05b96199b</sys_update_name>
+        <sys_updated_by>whgroup\smacdonald</sys_updated_by>
+        <sys_updated_on>2019-12-02 14:47:36</sys_updated_on>
+        <table>change_task</table>
+        <updated>false</updated>
+        <users/>
+        <users_groups_in_fields/>
+    </x_wihp_slack_slack_notifications>
+</record_update>

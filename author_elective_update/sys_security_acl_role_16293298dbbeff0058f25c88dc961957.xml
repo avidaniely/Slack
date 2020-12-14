@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2019-07-18 15:47:26</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>16293298dbbeff0058f25c88dc961957</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_wihp_slack_slack_notifications.admin</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_security_acl display_value="x_wihp_slack_slack_notifications">1a293298dbbeff0058f25c88dc961953</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_16293298dbbeff0058f25c88dc961957</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2019-08-14 10:21:22</sys_updated_on>
+        <sys_user_role display_value="admin" name="admin">2831a114c611228501d4ea6c309d626d</sys_user_role>
+        <transaction_id/>
+    </sys_security_acl_role>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</application>
+        <comments/>
+        <file_path/>
+        <instance_id>ea2e93d70a0aa03a009a2a3ce5e2c441</instance_id>
+        <instance_name>williamhilldev</instance_name>
+        <name>sys_security_acl_role_16293298dbbeff0058f25c88dc961957</name>
+        <order/>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2019-07-18 15:47:26</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>16293298dbbeff0058f25c88dc961957</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_wihp_slack_slack_notifications.admin</sys_name>
+        <sys_package display_value="Slack" source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_security_acl display_value="x_wihp_slack_slack_notifications">1a293298dbbeff0058f25c88dc961953</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_16293298dbbeff0058f25c88dc961957</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2019-08-14 10:21:22</sys_updated_on>
+        <sys_user_role display_value="admin" name="admin">2831a114c611228501d4ea6c309d626d</sys_user_role>
+        <transaction_id/>
+    </sys_security_acl_role>
+</record_update>]]></payload>
+        <payload_hash>567049937</payload_hash>
+        <record_name>x_wihp_slack_slack_notifications.admin</record_name>
+        <reverted_from/>
+        <source>dbf107e11b78a0102efe21fbee4bcbfb</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-11-30 16:09:06</sys_created_on>
+        <sys_id>20a28b651b78a0102efe21fbee4bcb6e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17619ea2ef50000001</sys_recorded_at>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-11-30 16:09:06</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>6ca28b658678a01092ff3553a523496d</update_guid>
+        <update_guid_history>6ca28b658678a01092ff3553a523496d:0,ae3203254478a010f24f9e5297429f77:-767476150,223203254478a010b6b407461ef72b75:-1446654762</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Record deleted 14-12-2020 10:48:33">a58ff98a1b85e8102efe21fbee4bcb89</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-12-14 10:48:33</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>04c9d83dd58a4c3080d71563b25d7240</sys_id>
+        <sys_metadata>16293298dbbeff0058f25c88dc961957</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_wihp_slack_slack_notifications.admin</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_parent display_value="">1a293298dbbeff0058f25c88dc961953</sys_parent>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_scope_delete display_value="">0584871c1e8e4bd0805876432c40c210</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_16293298dbbeff0058f25c88dc961957</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_16293298dbbeff0058f25c88dc961957">20a28b651b78a0102efe21fbee4bcb6e</sys_update_version>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-14 10:48:33</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

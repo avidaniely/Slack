@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_wihp_slack_slack_notifications">
+    <x_wihp_slack_slack_notifications action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <buttons/>
+        <channels>642bcf09dbc12850ad6326c2ca961910</channels>
+        <filter_condition table="rm_task">short_descriptionLIKEFW/^stateIN10,30,40,50,60,89,90,91,92,2,3^u_environment=1fedaac9dbcd0b400cd2fbc61d96195e^ORu_environment=1af3bf9e6fda0200ba1708c6eb3ee430^ORu_environment=784ffa95dbf18f40780cf9771d961924^ORu_environment=e23c44311d7c680459083e80575d31c2^ORu_environment=0304bf9e6fda0200ba1708c6eb3ee43d^short_descriptionLIKEFW^EQ<item endquery="false" field="short_description" goto="false" newquery="false" operator="LIKE" or="false" value="FW/"/>
+            <item display_value="10,30,40,50,60,89,90,91,92,2,3" endquery="false" field="state" goto="false" newquery="false" operator="IN" or="false" value="10,30,40,50,60,89,90,91,92,2,3"/>
+            <item display_table="u_cmdb_ci_environments" display_value="Live BRS" endquery="false" field="u_environment" goto="false" newquery="false" operator="=" or="false" value="1fedaac9dbcd0b400cd2fbc61d96195e"/>
+            <item display_table="u_cmdb_ci_environments" display_value="Live Gib" endquery="false" field="u_environment" goto="false" newquery="false" operator="=" or="true" value="1af3bf9e6fda0200ba1708c6eb3ee430"/>
+            <item display_table="u_cmdb_ci_environments" display_value="Live LD6" endquery="false" field="u_environment" goto="false" newquery="false" operator="=" or="true" value="784ffa95dbf18f40780cf9771d961924"/>
+            <item display_table="u_cmdb_ci_environments" display_value="Live Production" endquery="false" field="u_environment" goto="false" newquery="false" operator="=" or="true" value="e23c44311d7c680459083e80575d31c2"/>
+            <item display_table="u_cmdb_ci_environments" display_value="Live SCC" endquery="false" field="u_environment" goto="false" newquery="false" operator="=" or="true" value="0304bf9e6fda0200ba1708c6eb3ee43d"/>
+            <item endquery="false" field="short_description" goto="false" newquery="false" operator="LIKE" or="false" value="FW"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <groups/>
+        <include_unsubscribed>true</include_unsubscribed>
+        <inserted>false</inserted>
+        <message><![CDATA[Number: ${number}
+Assigned to: ${assigned_to}
+Environment: ${u_environment}
+Title: ${short_description}
+
+THIS CHANGE IS NOW State: ${state}
+
+------------------------------------------------------------------------------------------------------------]]></message>
+        <message_formatting>https://api.slack.com/reference/surfaces/formatting</message_formatting>
+        <name>services-monitoring FAR-RTASK</name>
+        <process_script><![CDATA[//*GlideRecord of the triggerd record* sourceRecord,
+ //*GlideRecord of messaging_inbound* messageGR, 
+//*GlideRecord of user* userGR, 
+//*GlideRecord of action* action]]></process_script>
+        <requested_by display_value="Sarah Jones">797b80cc0a0aa03a010eb0eeaebe32ad</requested_by>
+        <slack_channels>fars</slack_channels>
+        <subject/>
+        <sys_class_name>x_wihp_slack_slack_notifications</sys_class_name>
+        <sys_created_by>whgroup\smacdonald</sys_created_by>
+        <sys_created_on>2019-12-09 14:50:42</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>ef115072dbe1ccd060d35bd05b961946</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>services-monitoring FAR-RTASK</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>x_wihp_slack_slack_notifications_ef115072dbe1ccd060d35bd05b961946</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-11 13:50:31</sys_updated_on>
+        <table>rm_task</table>
+        <updated>true</updated>
+        <users/>
+        <users_groups_in_fields/>
+    </x_wihp_slack_slack_notifications>
+</record_update>

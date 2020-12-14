@@ -3,7 +3,7 @@
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>base_start=true,edge_encryption_enabled=true</attributes>
+        <attributes/>
         <audit>false</audit>
         <calculation>(function calculatedFieldValue(current) {
 
@@ -34,7 +34,7 @@
         <function_field>false</function_field>
         <internal_type display_value="">table_name</internal_type>
         <mandatory>false</mandatory>
-        <max_length>80</max_length>
+        <max_length>40</max_length>
         <name>x_wihp_slack_slack_notifications</name>
         <next_element/>
         <primary>false</primary>
@@ -54,8 +54,8 @@
         <sys_created_by>whgroup\adaniely</sys_created_by>
         <sys_created_on>2019-07-18 15:47:25</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
-        <sys_id>569287651b78a0102efe21fbee4bcbd5</sys_id>
-        <sys_mod_count>18</sys_mod_count>
+        <sys_id>af7246ce1b85e8102efe21fbee4bcb4b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Table</sys_name>
         <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy/>
@@ -63,7 +63,7 @@
         <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_dictionary_x_wihp_slack_slack_notifications_table</sys_update_name>
         <sys_updated_by>whgroup\adaniely</sys_updated_by>
-        <sys_updated_on>2020-12-02 19:59:27</sys_updated_on>
+        <sys_updated_on>2020-12-14 11:24:01</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

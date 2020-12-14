@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_wihp_slack_slack_notifications">
+    <x_wihp_slack_slack_notifications action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <buttons>e5d017f51bf024102efe21fbee4bcb68,d61117f51bf024102efe21fbee4bcb6c,bf21d3f51bf024102efe21fbee4bcb10,435117f51bf024102efe21fbee4bcb74,6f6117f51bf024102efe21fbee4bcb76</buttons>
+        <channels>e0924f75db78e01084da3307f496199f</channels>
+        <filter_condition/>
+        <groups/>
+        <include_unsubscribed>true</include_unsubscribed>
+        <inserted>true</inserted>
+        <message><![CDATA[Your ticket  <${slack_script:ticket URL}|${number}> has been resolved
+*Resolution information:*
+*How was it fixed?*: ${close_code}
+*Resolution Notes:* ${close_notes}
+*Ticket summary:*
+Title: ${short_description}
+Description: ${description}
+Assignment group: ${assignment_group}
+Assigned to: ${assigned_to}
+
+If we don't hear back from you within 3 days, the ticket will automatically be closed
+
+If your issue is resolved, we would appreciate your feedback to help us improve. Please tell us how we handled your request by clicking on the appropriate buttons  below
+]]></message>
+        <message_formatting>https://api.slack.com/reference/surfaces/formatting</message_formatting>
+        <name>Incident resolved</name>
+        <process_script><![CDATA[//*GlideRecord of the triggerd record* sourceRecord,
+ //*GlideRecord of messaging_inbound* messageGR, 
+//*GlideRecord of user* userGR, 
+//*GlideRecord of action* 
+
+sourceRecord.u_score=action;
+sourceRecord.update();
+
+result= 'Thank you for your response';
+
+]]></process_script>
+        <requested_by display_value="Avi Daniely">8c836360db3f8b007aa983305b9619a0</requested_by>
+        <slack_channels/>
+        <subject>${number} - Ticket resolved - ${short_description}</subject>
+        <sys_class_name>x_wihp_slack_slack_notifications</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-12-01 11:24:31</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>743ac7bd1bb024102efe21fbee4bcb37</sys_id>
+        <sys_mod_count>28</sys_mod_count>
+        <sys_name>Incident resolved</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>x_wihp_slack_slack_notifications_743ac7bd1bb024102efe21fbee4bcb37</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-14 11:19:14</sys_updated_on>
+        <table/>
+        <updated>true</updated>
+        <users/>
+        <users_groups_in_fields>caller_id</users_groups_in_fields>
+    </x_wihp_slack_slack_notifications>
+</record_update>

@@ -3,62 +3,152 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>name</element>
-            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ba00b27adb3e7b4058f25c88dc9619b1</list_id>
+            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">912342021bc5e8102efe21fbee4bcbb3</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>0</position>
             <sum>false</sum>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-07-26 09:32:25</sys_created_on>
-            <sys_id>f200b27adb3e7b4058f25c88dc9619b2</sys_id>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
+            <sys_id>d12342021bc5e8102efe21fbee4bcbb4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-07-26 09:32:25</sys_updated_on>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>active</element>
-            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ba00b27adb3e7b4058f25c88dc9619b1</list_id>
+            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">912342021bc5e8102efe21fbee4bcbb3</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>1</position>
             <sum>false</sum>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-07-26 09:32:25</sys_created_on>
-            <sys_id>7600b27adb3e7b4058f25c88dc9619b2</sys_id>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
+            <sys_id>592342021bc5e8102efe21fbee4bcbb4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-07-26 09:32:25</sys_updated_on>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>requested_by</element>
-            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ba00b27adb3e7b4058f25c88dc9619b1</list_id>
+            <element>buttons</element>
+            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">912342021bc5e8102efe21fbee4bcbb3</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>2</position>
             <sum>false</sum>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-07-26 09:32:25</sys_created_on>
-            <sys_id>f600b27adb3e7b4058f25c88dc9619b2</sys_id>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
+            <sys_id>d92342021bc5e8102efe21fbee4bcbb4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-07-26 09:32:25</sys_updated_on>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>slack_channels</element>
-            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">ba00b27adb3e7b4058f25c88dc9619b1</list_id>
+            <element>channels</element>
+            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">912342021bc5e8102efe21fbee4bcbb3</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>3</position>
             <sum>false</sum>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-07-26 09:32:25</sys_created_on>
-            <sys_id>7a00b27adb3e7b4058f25c88dc9619b2</sys_id>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
+            <sys_id>5d2342021bc5e8102efe21fbee4bcbb4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-07-26 09:32:25</sys_updated_on>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>filter_condition</element>
+            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">912342021bc5e8102efe21fbee4bcbb3</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
+            <sys_id>dd2342021bc5e8102efe21fbee4bcbb4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>include_unsubscribed</element>
+            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">912342021bc5e8102efe21fbee4bcbb3</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
+            <sys_id>512342021bc5e8102efe21fbee4bcbb5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>inserted</element>
+            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">912342021bc5e8102efe21fbee4bcbb3</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
+            <sys_id>d12342021bc5e8102efe21fbee4bcbb5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>message</element>
+            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">912342021bc5e8102efe21fbee4bcbb3</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
+            <sys_id>552342021bc5e8102efe21fbee4bcbb5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>message_formatting</element>
+            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">912342021bc5e8102efe21fbee4bcbb3</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>8</position>
+            <sum>false</sum>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
+            <sys_id>d52342021bc5e8102efe21fbee4bcbb5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>process_script</element>
+            <list_id display_value="x_wihp_slack_slack_notifications" element="NULL" name="x_wihp_slack_slack_notifications" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">912342021bc5e8102efe21fbee4bcbb3</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>9</position>
+            <sum>false</sum>
+            <sys_created_by>whgroup\adaniely</sys_created_by>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
+            <sys_id>592342021bc5e8102efe21fbee4bcbb5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>whgroup\adaniely</sys_updated_by>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
@@ -72,10 +162,10 @@
             <sum>false</sum>
             <sys_class_name>sys_ui_list</sys_class_name>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-07-26 09:32:25</sys_created_on>
+            <sys_created_on>2020-12-14 11:04:22</sys_created_on>
             <sys_customer_update>false</sys_customer_update>
             <sys_domain>global</sys_domain>
-            <sys_id>ba00b27adb3e7b4058f25c88dc9619b1</sys_id>
+            <sys_id>912342021bc5e8102efe21fbee4bcbb3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_wihp_slack_slack_notifications</sys_name>
             <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
@@ -84,7 +174,7 @@
             <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
             <sys_update_name>sys_ui_list_x_wihp_slack_slack_notifications_null</sys_update_name>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2019-07-26 09:32:25</sys_updated_on>
+            <sys_updated_on>2020-12-14 11:04:22</sys_updated_on>
             <sys_user/>
             <view display_value="Default view" name="NULL">Default view</view>
             <view_name/>

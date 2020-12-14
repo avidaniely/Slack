@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_wihp_slack_slack_notifications">
+    <x_wihp_slack_slack_notifications action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <buttons/>
+        <channels>e19a4345dbc12850ad6326c2ca9619d2</channels>
+        <filter_condition table="u_test_environment_downtime">u_downtime_endVALCHANGES^ORu_downtime_startVALCHANGES^ORu_impactVALCHANGES^ORu_reasonVALCHANGES^ORu_environmentVALCHANGES^u_downtime_startRELATIVEGE@minute@ahead@5^u_state=Active^NQu_stateCHANGESTOActive^u_downtime_startRELATIVEGE@hour@ago@0^EQ<item endquery="false" field="u_downtime_end" goto="false" newquery="false" operator="VALCHANGES" or="false" value=""/>
+            <item endquery="false" field="u_downtime_start" goto="false" newquery="false" operator="VALCHANGES" or="true" value=""/>
+            <item endquery="false" field="u_impact" goto="false" newquery="false" operator="VALCHANGES" or="true" value=""/>
+            <item endquery="false" field="u_reason" goto="false" newquery="false" operator="VALCHANGES" or="true" value=""/>
+            <item endquery="false" field="u_environment" goto="false" newquery="false" operator="VALCHANGES" or="true" value=""/>
+            <item endquery="false" field="u_downtime_start" goto="false" newquery="false" operator="RELATIVE" or="false" value="GE@minute@ahead@5"/>
+            <item display_value="Active" endquery="false" field="u_state" goto="false" newquery="false" operator="=" or="false" value="Active"/>
+            <item display_value="Active" endquery="false" field="u_state" goto="false" newquery="true" operator="CHANGESTO" or="false" value="Active"/>
+            <item endquery="false" field="u_downtime_start" goto="false" newquery="false" operator="RELATIVE" or="false" value="GE@hour@ago@0"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <groups name="Slack test group">8dcfc4b4db93fb00780cf9771d9619fb</groups>
+        <include_unsubscribed>true</include_unsubscribed>
+        <inserted>true</inserted>
+        <message><![CDATA[*Test Environment Downtime Notification - ${u_impact_type} -  ${u_title}*
+*Test Environment*:  ${u_environment}
+*Reason*: ${u_reason}
+*Impact*: ${u_impact}
+*Email Sender*:  ${u_email_sender}
+*Date And Time*:  ${u_downtime_start}
+*Duration*: ${u_glide_duration_1}
+<!here>]]></message>
+        <message_formatting>https://api.slack.com/reference/surfaces/formatting</message_formatting>
+        <name>Test Environment Downtime</name>
+        <process_script><![CDATA[//*GlideRecord of the triggerd record* sourceRecord,
+ //*GlideRecord of messaging_inbound* messageGR, 
+//*GlideRecord of user* userGR, 
+//*GlideRecord of action* action]]></process_script>
+        <requested_by display_value="Avi Daniely">8c836360db3f8b007aa983305b9619a0</requested_by>
+        <slack_channels>service-now-test2</slack_channels>
+        <subject/>
+        <sys_class_name>x_wihp_slack_slack_notifications</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2019-07-18 15:53:53</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>298a7a1cdbbeff0058f25c88dc96195b</sys_id>
+        <sys_mod_count>52</sys_mod_count>
+        <sys_name>Test Environment Downtime</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>x_wihp_slack_slack_notifications_298a7a1cdbbeff0058f25c88dc96195b</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-11 13:48:18</sys_updated_on>
+        <table>u_test_environment_downtime</table>
+        <updated>true</updated>
+        <users>8c836360db3f8b007aa983305b9619a0</users>
+        <users_groups_in_fields/>
+    </x_wihp_slack_slack_notifications>
+</record_update>

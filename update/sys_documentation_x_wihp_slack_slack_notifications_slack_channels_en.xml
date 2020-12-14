@@ -10,9 +10,9 @@
             <plural>Slack Channels (Depreched)</plural>
             <sys_class_name>sys_documentation</sys_class_name>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2019-07-18 16:06:46</sys_created_on>
+            <sys_created_on>2020-12-14 10:51:47</sys_created_on>
             <sys_customer_update>false</sys_customer_update>
-            <sys_id>d69287651b78a0102efe21fbee4bcbd4</sys_id>
+            <sys_id>7c40ceca1b85e8102efe21fbee4bcbbe</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_name>x_wihp_slack_slack_notifications</sys_name>
             <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
@@ -21,7 +21,7 @@
             <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
             <sys_update_name>sys_documentation_x_wihp_slack_slack_notifications_slack_channels_en</sys_update_name>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2020-11-25 16:30:53</sys_updated_on>
+            <sys_updated_on>2020-12-14 10:53:02</sys_updated_on>
             <url/>
             <url_target/>
         </sys_documentation>

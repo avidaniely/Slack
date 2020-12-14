@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_wihp_slack_slack_notifications">
+    <x_wihp_slack_slack_notifications action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <buttons/>
+        <channels>62aa8b45dbc12850ad6326c2ca9619e7</channels>
+        <filter_condition table="rm_task">stateCHANGESTO40^ORstateCHANGESTO50^ORstateCHANGESTO3^u_environment=6e3c44311d7c680459083e80575d31c1^ORu_environment=ee3c44311d7c680459083e80575d31c2^ORu_environment=fa3c44311d7c680459083e80575d31c6^ORu_environment=0304bf9e6fda0200ba1708c6eb3ee43d^closed_by=4c5632db0f1a32801e963e7ce1050e89^ORclosed_by=5791673a37725e802f4b466754990e84^ORclosed_by=29bce744db9293487aa983305b961975^ORclosed_by=4a3751bb0ff4b6047444c9cce1050e67^ORclosed_by=2d9722d60f8876407b6dbb8ce1050e99^ORclosed_by=797b502e0a0aa03a006132adcfefc0f8^ORclosed_by=797b5abb0a0aa03a01550cbaba971e78^ORclosed_by=7c4798e5dbc9db0475bee5ea4b9619f4^ORclosed_by=797b6e610a0aa03a012ebb422aac5e85^ORclosed_by=7c47d8e5dbc9db0475bee5ea4b961909^ORclosed_by=3847d8e5dbc9db0475bee5ea4b96190e^ORclosed_by=37f6fd4d0f5f2a000996b0c362050e24^ORclosed_by=c119d3b80f31264000dc715ce1050edf^ORclosed_by=90a1ea95dba2d7007aa983305b9619d1^ORclosed_by=4868700fdbb813040134ae994b96193d^EQ<item display_value="Successful" endquery="false" field="state" goto="false" newquery="false" operator="CHANGESTO" or="false" value="40"/>
+            <item display_value="Completed with issues" endquery="false" field="state" goto="false" newquery="false" operator="CHANGESTO" or="true" value="50"/>
+            <item display_value="Complete" endquery="false" field="state" goto="false" newquery="false" operator="CHANGESTO" or="true" value="3"/>
+            <item display_table="u_cmdb_ci_environments" display_value="Pre Prod 1" endquery="false" field="u_environment" goto="false" newquery="false" operator="=" or="false" value="6e3c44311d7c680459083e80575d31c1"/>
+            <item display_table="u_cmdb_ci_environments" display_value="Pre Prod 2" endquery="false" field="u_environment" goto="false" newquery="false" operator="=" or="true" value="ee3c44311d7c680459083e80575d31c2"/>
+            <item display_table="u_cmdb_ci_environments" display_value="System Test" endquery="false" field="u_environment" goto="false" newquery="false" operator="=" or="true" value="fa3c44311d7c680459083e80575d31c6"/>
+            <item display_table="u_cmdb_ci_environments" display_value="Live SCC" endquery="false" field="u_environment" goto="false" newquery="false" operator="=" or="true" value="0304bf9e6fda0200ba1708c6eb3ee43d"/>
+            <item display_table="sys_user" display_value="Sergio Rua" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="false" value="4c5632db0f1a32801e963e7ce1050e89"/>
+            <item display_table="sys_user" display_value="Rob Eagleton" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="5791673a37725e802f4b466754990e84"/>
+            <item display_table="sys_user" display_value="Paul Liddle" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="29bce744db9293487aa983305b961975"/>
+            <item display_table="sys_user" display_value="Geoff Kendal" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="4a3751bb0ff4b6047444c9cce1050e67"/>
+            <item display_table="sys_user" display_value="Jiri Dokoupil" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="2d9722d60f8876407b6dbb8ce1050e99"/>
+            <item display_table="sys_user" display_value="Daniel Ferry" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="797b502e0a0aa03a006132adcfefc0f8"/>
+            <item display_table="sys_user" display_value="Ian Driver" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="797b5abb0a0aa03a01550cbaba971e78"/>
+            <item display_table="sys_user" display_value="Mike Grice" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="7c4798e5dbc9db0475bee5ea4b9619f4"/>
+            <item display_table="sys_user" display_value="Mick Brown" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="797b6e610a0aa03a012ebb422aac5e85"/>
+            <item display_table="sys_user" display_value="Nick Abbott" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="7c47d8e5dbc9db0475bee5ea4b961909"/>
+            <item display_table="sys_user" display_value="Temi Oketunji" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="3847d8e5dbc9db0475bee5ea4b96190e"/>
+            <item display_table="sys_user" display_value="Jakub Kusmierz" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="37f6fd4d0f5f2a000996b0c362050e24"/>
+            <item display_table="sys_user" display_value="Josh Shepheard" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="c119d3b80f31264000dc715ce1050edf"/>
+            <item display_table="sys_user" display_value="Bernd Gebhardt" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="90a1ea95dba2d7007aa983305b9619d1"/>
+            <item display_table="sys_user" display_value="Yekanth Ventikeela" endquery="false" field="closed_by" goto="false" newquery="false" operator="=" or="true" value="4868700fdbb813040134ae994b96193d"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <groups/>
+        <include_unsubscribed>true</include_unsubscribed>
+        <inserted>true</inserted>
+        <message><![CDATA[${u_application} ${u_code_version} was deployed into ${u_environment} by ${closed_by} as "${state}"
+${description}]]></message>
+        <message_formatting>https://api.slack.com/reference/surfaces/formatting</message_formatting>
+        <name>Retail-pp-release</name>
+        <process_script><![CDATA[//*GlideRecord of the triggerd record* sourceRecord,
+ //*GlideRecord of messaging_inbound* messageGR, 
+//*GlideRecord of user* userGR, 
+//*GlideRecord of action* action]]></process_script>
+        <requested_by/>
+        <slack_channels>retail-pp-release</slack_channels>
+        <subject/>
+        <sys_class_name>x_wihp_slack_slack_notifications</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2019-08-13 15:10:29</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>6a0a6cb8db17fb00780cf9771d961956</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Retail-pp-release</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>x_wihp_slack_slack_notifications_6a0a6cb8db17fb00780cf9771d961956</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-11 13:48:19</sys_updated_on>
+        <table>rm_task</table>
+        <updated>true</updated>
+        <users/>
+        <users_groups_in_fields/>
+    </x_wihp_slack_slack_notifications>
+</record_update>

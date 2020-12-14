@@ -47,7 +47,7 @@
         <reference_qual/>
         <reference_qual_condition/>
         <reference_type/>
-        <sizeclass>529</sizeclass>
+        <sizeclass>573</sizeclass>
         <spell_check>false</spell_check>
         <staged>false</staged>
         <sys_class_name>sys_dictionary</sys_class_name>
@@ -55,7 +55,7 @@
         <sys_created_on>2020-11-25 14:12:01</sys_created_on>
         <sys_customer_update>false</sys_customer_update>
         <sys_id>1ce73000db70e85058f25c88dc9619a1</sys_id>
-        <sys_mod_count>14</sys_mod_count>
+        <sys_mod_count>16</sys_mod_count>
         <sys_name>x_wihp_slack_imp_slack_channels</sys_name>
         <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
         <sys_policy/>
@@ -63,7 +63,7 @@
         <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
         <sys_update_name>sys_dictionary_x_wihp_slack_imp_slack_channels_null</sys_update_name>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2020-12-10 18:47:15</sys_updated_on>
+        <sys_updated_on>2020-12-11 18:47:13</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

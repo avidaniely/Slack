@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_wihp_slack_slack_notifications">
+    <x_wihp_slack_slack_notifications action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <buttons/>
+        <channels/>
+        <filter_condition table="incident">categoryCHANGESTOPayments^ORcategoryCHANGESTOSportsbook Web^ORcategoryCHANGESTOSportsbook Native^assigned_toISEMPTY^EQ<item display_value="Payments" endquery="false" field="category" goto="false" newquery="false" operator="CHANGESTO" or="false" value="Payments"/>
+            <item display_value="Sportsbook Web" endquery="false" field="category" goto="false" newquery="false" operator="CHANGESTO" or="true" value="Sportsbook Web"/>
+            <item display_value="Sportsbook Native" endquery="false" field="category" goto="false" newquery="false" operator="CHANGESTO" or="true" value="Sportsbook Native"/>
+            <item endquery="false" field="assigned_to" goto="false" newquery="false" operator="ISEMPTY" or="false" value=""/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <groups/>
+        <include_unsubscribed>true</include_unsubscribed>
+        <inserted>true</inserted>
+        <message><![CDATA[Number: ${number}
+Title: ${short_description}
+Opened: ${opened_at}
+Priority: ${priority}]]></message>
+        <message_formatting>https://api.slack.com/reference/surfaces/formatting</message_formatting>
+        <name>Sportbook incident created</name>
+        <process_script><![CDATA[//*GlideRecord of the triggerd record* sourceRecord,
+ //*GlideRecord of messaging_inbound* messageGR, 
+//*GlideRecord of user* userGR, 
+//*GlideRecord of action* action]]></process_script>
+        <requested_by display_value="Jack Johnson">797b5f170a0aa03a0026b9be5af98fc1</requested_by>
+        <slack_channels>sportsbook-support</slack_channels>
+        <subject/>
+        <sys_class_name>x_wihp_slack_slack_notifications</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2019-08-20 09:33:31</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>b93fdbbadb1bf70060d35bd05b96194a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Sportbook incident created</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>x_wihp_slack_slack_notifications_b93fdbbadb1bf70060d35bd05b96194a</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2019-08-20 10:21:11</sys_updated_on>
+        <table>incident</table>
+        <updated>true</updated>
+        <users/>
+        <users_groups_in_fields/>
+    </x_wihp_slack_slack_notifications>
+</record_update>

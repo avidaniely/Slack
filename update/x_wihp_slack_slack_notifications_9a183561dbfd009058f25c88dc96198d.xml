@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_wihp_slack_slack_notifications">
+    <x_wihp_slack_slack_notifications action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <buttons/>
+        <channels>303b8749dbc12850ad6326c2ca96195e</channels>
+        <filter_condition table="u_live_environment_downtime">u_send_notification_email=true^u_release.sys_class_name=rm_release^EQ<item endquery="false" field="u_send_notification_email" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="false" field="u_release.sys_class_name" goto="false" newquery="false" operator="=" or="false" value="rm_release"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <groups/>
+        <include_unsubscribed>true</include_unsubscribed>
+        <inserted>true</inserted>
+        <message><![CDATA[* ${u_state} - Live Environment ${u_impact_type} Notification - ${u_title}*
+
+*Environment*: ${u_environment}
+*Reason*: ${u_reason}
+*Impact*: ${u_impact}
+*From*:  Release Management
+*Reference*:  ${u_release}
+*Date And Time*: ${u_downtime_start}
+*Duration*: ${u_doration}
+
+${u_completed_notes}
+<!here>]]></message>
+        <message_formatting>https://api.slack.com/reference/surfaces/formatting</message_formatting>
+        <name>Release Live downtime</name>
+        <process_script><![CDATA[//*GlideRecord of the triggerd record* sourceRecord,
+ //*GlideRecord of messaging_inbound* messageGR, 
+//*GlideRecord of user* userGR, 
+//*GlideRecord of action* action]]></process_script>
+        <requested_by display_value="Raj Panesar">f2c5878b20b09504879e16d0395825d7</requested_by>
+        <slack_channels>wh-production-downtime</slack_channels>
+        <subject/>
+        <sys_class_name>x_wihp_slack_slack_notifications</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2019-12-18 11:23:56</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>9a183561dbfd009058f25c88dc96198d</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>Release Live downtime</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>x_wihp_slack_slack_notifications_9a183561dbfd009058f25c88dc96198d</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-11 13:48:19</sys_updated_on>
+        <table>u_live_environment_downtime</table>
+        <updated>true</updated>
+        <users/>
+        <users_groups_in_fields/>
+    </x_wihp_slack_slack_notifications>
+</record_update>

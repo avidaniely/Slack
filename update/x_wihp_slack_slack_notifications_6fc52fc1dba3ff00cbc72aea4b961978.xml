@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_wihp_slack_slack_notifications">
+    <x_wihp_slack_slack_notifications action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <buttons/>
+        <channels/>
+        <filter_condition table="rm_release">u_state=1^u_substantial_changeCHANGESTOYes^EQ<item display_value="Open" endquery="false" field="u_state" goto="false" newquery="false" operator="=" or="false" value="1"/>
+            <item display_value="Yes" endquery="false" field="u_substantial_change" goto="false" newquery="false" operator="CHANGESTO" or="false" value="Yes"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <groups/>
+        <include_unsubscribed>true</include_unsubscribed>
+        <inserted>true</inserted>
+        <message><![CDATA[Release ${number} has been flagged as Yes to the question "Substantial change to critical component.
+Contact ${requested_by} to confirm this is correct]]></message>
+        <message_formatting>https://api.slack.com/reference/surfaces/formatting</message_formatting>
+        <name>Substantial Change to Critical Component</name>
+        <process_script><![CDATA[//*GlideRecord of the triggerd record* sourceRecord,
+ //*GlideRecord of messaging_inbound* messageGR, 
+//*GlideRecord of user* userGR, 
+//*GlideRecord of action* action]]></process_script>
+        <requested_by display_value="Sarah Jones">797b80cc0a0aa03a010eb0eeaebe32ad</requested_by>
+        <slack_channels>substantial_change_to_critical_component</slack_channels>
+        <subject/>
+        <sys_class_name>x_wihp_slack_slack_notifications</sys_class_name>
+        <sys_created_by>whgroup\sajones</sys_created_by>
+        <sys_created_on>2019-08-27 09:56:19</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>6fc52fc1dba3ff00cbc72aea4b961978</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Substantial Change to Critical Component</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>x_wihp_slack_slack_notifications_6fc52fc1dba3ff00cbc72aea4b961978</sys_update_name>
+        <sys_updated_by>whgroup\sajones</sys_updated_by>
+        <sys_updated_on>2019-11-05 15:42:09</sys_updated_on>
+        <table>rm_release</table>
+        <updated>false</updated>
+        <users/>
+        <users_groups_in_fields/>
+    </x_wihp_slack_slack_notifications>
+</record_update>
