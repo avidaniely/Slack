@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element label="Buttons" max_length="40" name="x_wihp_slack_buttons" sizeclass="7" type="collection">
+    <element extends="sys_metadata" label="Buttons" max_length="40" name="x_wihp_slack_buttons" sizeclass="7" type="collection">
         <element choice="1" label="Style" max_length="40" name="style" type="string">
             <choice>
-                <element inactive_on_update="false" label="danger" value="danger"/>
-                <element inactive_on_update="false" label="primary" value="primary"/>
+                <element inactive_on_update="false" label="danger" sequence="0" value="danger"/>
+                <element inactive_on_update="false" label="primary" sequence="1" value="primary"/>
             </choice>
         </element>
         <element display="true" label="Text" mandatory="true" max_length="40" name="text" type="string"/>

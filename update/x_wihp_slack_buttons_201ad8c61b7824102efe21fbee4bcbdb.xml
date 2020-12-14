@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_wihp_slack_buttons">
+    <x_wihp_slack_buttons action="INSERT_OR_UPDATE">
+        <style>danger</style>
+        <sys_class_name>x_wihp_slack_buttons</sys_class_name>
+        <sys_created_by>whgroup\adaniely</sys_created_by>
+        <sys_created_on>2020-12-01 17:09:47</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>201ad8c61b7824102efe21fbee4bcbdb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reject</sys_name>
+        <sys_package display_value="Slack Management " source="x_wihp_slack">5c338f75dbc2170058f25c88dc961986</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="Slack Management ">5c338f75dbc2170058f25c88dc961986</sys_scope>
+        <sys_update_name>x_wihp_slack_buttons_201ad8c61b7824102efe21fbee4bcbdb</sys_update_name>
+        <sys_updated_by>whgroup\adaniely</sys_updated_by>
+        <sys_updated_on>2020-12-01 17:09:47</sys_updated_on>
+        <text>Reject</text>
+        <value>Reject</value>
+    </x_wihp_slack_buttons>
+</record_update>

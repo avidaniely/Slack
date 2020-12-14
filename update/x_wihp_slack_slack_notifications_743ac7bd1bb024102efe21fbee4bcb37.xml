@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="x_wihp_slack_slack_notifications">
     <x_wihp_slack_slack_notifications action="INSERT_OR_UPDATE">
         <active>true</active>
-        <buttons>e5d017f51bf024102efe21fbee4bcb68,d61117f51bf024102efe21fbee4bcb6c,bf21d3f51bf024102efe21fbee4bcb10,435117f51bf024102efe21fbee4bcb74,6f6117f51bf024102efe21fbee4bcb76</buttons>
+        <buttons/>
         <channels>e0924f75db78e01084da3307f496199f</channels>
         <filter_condition/>
         <groups/>

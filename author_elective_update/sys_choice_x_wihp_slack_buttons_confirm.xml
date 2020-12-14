@@ -18,41 +18,5 @@
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
             <sys_updated_on>2020-11-24 13:36:03</sys_updated_on>
         </sys_choice_set>
-        <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value/>
-            <element>confirm</element>
-            <hint/>
-            <inactive>false</inactive>
-            <label>Yes</label>
-            <language>en</language>
-            <name>x_wihp_slack_buttons</name>
-            <sequence>0</sequence>
-            <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2020-11-24 13:36:03</sys_created_on>
-            <sys_domain>global</sys_domain>
-            <sys_id>c4166f2fdbe0685058f25c88dc961961</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2020-11-24 13:36:03</sys_updated_on>
-            <value>Yes</value>
-        </sys_choice>
-        <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value/>
-            <element>confirm</element>
-            <hint/>
-            <inactive>false</inactive>
-            <label>No</label>
-            <language>en</language>
-            <name>x_wihp_slack_buttons</name>
-            <sequence>1</sequence>
-            <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2020-11-24 13:36:04</sys_created_on>
-            <sys_domain>global</sys_domain>
-            <sys_id>cc166f2fdbe0685058f25c88dc961963</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2020-11-24 13:36:04</sys_updated_on>
-            <value>No</value>
-        </sys_choice>
     </sys_choice>
 </record_update>

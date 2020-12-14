@@ -26,14 +26,14 @@
             <label>danger</label>
             <language>en</language>
             <name>x_wihp_slack_buttons</name>
-            <sequence/>
+            <sequence>0</sequence>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2020-11-19 11:38:55</sys_created_on>
+            <sys_created_on>2020-12-14 12:05:58</sys_created_on>
             <sys_domain>global</sys_domain>
-            <sys_id>574b190edb64205058f25c88dc9619cf</sys_id>
+            <sys_id>e7311e861b09e8102efe21fbee4bcb50</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2020-11-19 11:38:55</sys_updated_on>
+            <sys_updated_on>2020-12-14 12:05:58</sys_updated_on>
             <value>danger</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -44,14 +44,14 @@
             <label>primary</label>
             <language>en</language>
             <name>x_wihp_slack_buttons</name>
-            <sequence/>
+            <sequence>1</sequence>
             <sys_created_by>whgroup\adaniely</sys_created_by>
-            <sys_created_on>2020-11-19 11:38:37</sys_created_on>
+            <sys_created_on>2020-12-14 12:05:59</sys_created_on>
             <sys_domain>global</sys_domain>
-            <sys_id>b7da550edb64205058f25c88dc96192d</sys_id>
+            <sys_id>6b311e861b09e8102efe21fbee4bcb52</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>whgroup\adaniely</sys_updated_by>
-            <sys_updated_on>2020-11-19 11:38:37</sys_updated_on>
+            <sys_updated_on>2020-12-14 12:05:59</sys_updated_on>
             <value>primary</value>
         </sys_choice>
     </sys_choice>
