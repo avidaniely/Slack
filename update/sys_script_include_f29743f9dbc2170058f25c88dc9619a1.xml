@@ -89,46 +89,46 @@ SlackMessage.prototype = {
     },
 	
 	
-	formatMessage : function (notificationGR,recoedGR){
+	formatMessage : function (notificationGR,recordGR){
 	
         
         var messageObj={};
         messageObj.subject='';
         messageObj.message='';
-        messageObj.recordID=recoedGR.sys_id;
+        messageObj.recordID=recordGR.sys_id;
         if (notificationGR.getValue('subject')){
-            subject=notificationGR.getValue('subject');
-            messageObj.subject='*'+new x_wihp_slack.RecordToHTMLCustom(recoedGR.getTableName(), recoedGR.getValue('sys_id'), subject).toString()+'*';
+            var subject=notificationGR.getValue('subject');
+            messageObj.subject='*'+new x_wihp_slack.RecordToHTMLCustom(recordGR.getTableName(), recordGR.getValue('sys_id'), subject).toString()+'*';
         }
         if (notificationGR.getValue('message')){
-            message=notificationGR.getValue('message');
-            messageObj.message=new x_wihp_slack.RecordToHTMLCustom(recoedGR.getTableName(), recoedGR.getValue('sys_id'), message).toString();
+            var message=notificationGR.getValue('message');
+            messageObj.message=new x_wihp_slack.RecordToHTMLCustom(recordGR.getTableName(), recordGR.getValue('sys_id'), message).toString();
         }
         return messageObj;	
 	},
 	
-    execute: function(notificationGR, recoedGR) {
+    execute: function(notificationGR, recordGR) {
 
-        var text = this.formatMessage(notificationGR,recoedGR); 
+        var text = this.formatMessage(notificationGR,recordGR); 
         if (!notificationGR.channels.nil()){
-            this.sendToCahnnel(notificationGR,text);
+            this.sendToChannel(notificationGR,text);
         }
         if (!notificationGR.users_groups_in_fields.nil()||!notificationGR.users.nil()){
-            this.sendPrivare(notificationGR,text,recoedGR);
+            this.sendPrivate(notificationGR,text,recordGR);
 
         }
 
         return true;
     },
 
-    sendPrivare :function (notificationGR,text,recoedGR){
+    sendPrivate :function (notificationGR,text,recordGR){
 
         var userList=[];
         if (!notificationGR.users_groups_in_fields.nil()){
             var users_groups_in_fields = notificationGR.users_groups_in_fields;
              var usersArr = users_groups_in_fields.split(",");
              for (var i = 0; i < usersArr.length; i++) {
-                 var userSlackId = this._getUserSlackIDByFieldName(usersArr[i],recoedGR);
+                 var userSlackId = this._getUserSlackIDByFieldName(usersArr[i],recordGR);
                 if (userSlackId)
                  userList.push(userSlackId);
             }
@@ -155,7 +155,7 @@ SlackMessage.prototype = {
       
     },
 
-    sendToCahnnel :function (notificationGR,text){
+    sendToChannel :function (notificationGR,text){
 
         var channelsArr = notificationGR.channels.split(",");       
         for (var i = 0; i < channelsArr.length; i++) {
@@ -171,7 +171,6 @@ SlackMessage.prototype = {
                 slackChannel.next();
                 this._send(notificationGR,text, slackChannel.name);
             }
-            this._send(notificationGR,text, channelsArr[i]);
         }
     },
 
@@ -239,14 +238,14 @@ SlackMessage.prototype = {
 
 
 
-    _getUserSlackIDByFieldName: function(fieldName,recoedGR) {
+    _getUserSlackIDByFieldName: function(fieldName,recordGR) {
 		
     
         var fieldsArr = fieldName.split('.');
         for(var i=0; i<fieldsArr.length-1;i++){
-            recoedGR= recoedGR[fieldsArr[i]].getRefRecord();
+            recordGR= recordGR[fieldsArr[i]].getRefRecord();
         }
-        var userID = recoedGR[fieldsArr[fieldsArr.length-1]];
+        var userID = recordGR[fieldsArr[fieldsArr.length-1]];
 
 
         if (userID){

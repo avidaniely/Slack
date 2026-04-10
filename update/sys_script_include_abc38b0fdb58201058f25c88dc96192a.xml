@@ -14,7 +14,7 @@ slack_shortcut.prototype = {
         this.payloadObj = payload;
         this.type = this.payloadObj.type;
         this.callback_id = this.payloadObj.callback_id;
-        this.resposeURL = this.payloadObj.response_url;
+        this.responseURL = this.payloadObj.response_url;
     },
 
 
@@ -36,18 +36,18 @@ slack_shortcut.prototype = {
             grXWSUM2USN.addQuery('user', userID);
             grXWSUM2USN.query();
             if (!grXWSUM2USN.hasNext()) {
-                var grXWSUM2USN = new GlideRecord('x_wihp_slack_unsubscribe_m2m_users_slack_notifications');
+                grXWSUM2USN = new GlideRecord('x_wihp_slack_unsubscribe_m2m_users_slack_notifications');
                 grXWSUM2USN.initialize();
                 grXWSUM2USN.setValue('slack_notifications', notificationID);
                 grXWSUM2USN.setValue('user', userID);
                 var UnsubscribedID = grXWSUM2USN.insert();
             } else
-                return this.brodcastResponse('you already unsubscribed');
+                return this.broadcastResponse('you already unsubscribed');
 
             if (UnsubscribedID)
-                return this.brodcastResponse('Unsubscribed successfully');
+                return this.broadcastResponse('Unsubscribed successfully');
             else
-                return this.brodcastResponse("Something went wrong");
+                return this.broadcastResponse("Something went wrong");
         }
 
 
@@ -80,9 +80,9 @@ slack_shortcut.prototype = {
         evaluator.putVariable('response', this);
 
         evaluator.evaluateScript(grXWSSN, 'process_script', null);
-        result = evaluator.getVariable('result');
+        var result = evaluator.getVariable('result');
 		
-        return this.brodcastResponse(result);
+        return this.broadcastResponse(result);
     },
 
 
@@ -94,17 +94,18 @@ slack_shortcut.prototype = {
         var trigger = '&trigger_id=' + triggerID;
         var token = gs.getProperty('x_wihp_slack.slack_message.Bot.User.OAuth.Access.Token');
         var endpoint = 'https://slack.com/api/dialog.open?token=' + token + '&dialog=' + dialog + '&trigger_id=' + triggerID;
+        var res;
         try {
             var r = new sn_ws.RESTMessageV2();
             r.setHttpMethod('post');
             r.setEndpoint(endpoint);
             r.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
-            var res = r.execute();
+            res = r.execute();
         } catch (ex) {
             var exmessage = ex.message;
             gs.info(exmessage, 'shortcut');
         }
-        return res.getStatusCode();
+        return res ? res.getStatusCode() : null;
     },
 
 
@@ -120,24 +121,25 @@ slack_shortcut.prototype = {
         var trigger = '&trigger_id=' + triggerID;
         var token = gs.getProperty('x_wihp_slack.slack_message.Bot.User.OAuth.Access.Token');
         var endpoint = 'https://slack.com/api/dialog.open?token=' + token + '&dialog=' + dialog + '&trigger_id=' + triggerID;
+        var res;
         try {
             var r = new sn_ws.RESTMessageV2();
             r.setHttpMethod('post');
             r.setEndpoint(endpoint);
             r.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
-            var res = r.execute();
+            res = r.execute();
         } catch (ex) {
             var exmessage = ex.message;
             gs.info(exmessage, 'shortcut');
         }
-        return res.getStatusCode();
+        return res ? res.getStatusCode() : null;
     },
 
 
     incident_dialog_submission: function() {
 
         var message = '';
-        var resposeURL = this.payloadObj.response_url;
+        var responseURL = this.payloadObj.response_url;
         var caller = this._getUserBySlackID(this.payloadObj.submission.caller); /////////
         var short_desc = this.payloadObj.submission.short_desc;
         var description = this.payloadObj.submission.desc;
@@ -157,28 +159,29 @@ slack_shortcut.prototype = {
             message = "Incident <" + gs.getProperty('glide.servlet.uri') + grIncident.getLink() + "|" + grIncident.number + "> created";
         else
             message = "internal error";
-        return this.brodcastResponse(message);
+        return this.broadcastResponse(message);
     },
 
 
-    brodcastResponse: function(message) {
+    broadcastResponse: function(message) {
         var responseJson = {
             "response_type": "ephemeral",
             "replace_original": false,
             "text": ""
         };
         responseJson.text = message;
+        var res;
         try {
             var r = new sn_ws.RESTMessageV2();
             r.setHttpMethod('post');
-            r.setEndpoint(this.resposeURL);
+            r.setEndpoint(this.responseURL);
             r.setRequestBody(JSON.stringify(responseJson));
             r.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
-            var res = r.execute();
+            res = r.execute();
         } catch (ex) {
             var exmessage = ex.message;
         }
-        return res.getStatusCode();
+        return res ? res.getStatusCode() : null;
     },
 
 
